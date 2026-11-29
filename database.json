@@ -1,5 +1,5 @@
 {
- "date": "2026-11-24",
+ "date": "2026-11-29",
  "schema": 8,
  "books": 36,
  "hadith": 125068,
@@ -51,8 +51,8 @@
   "openiti-tusi-fihrist",
   "openiti-tusi-rijal"
  ],
- "file": "isnady-db-2026-11-24.zip",
- "size": 510374200,
- "sha256": "923c7f57ba7101da82af372762651cb4239a49e87dfeecfb4327563b85976e96",
- "url": "https://github.com/bayramkotan/isnady-data/releases/download/db-2026-11-24/isnady-db-2026-11-24.zip"
+ "file": "isnady-db-2026-11-29.zip",
+ "size": 511911083,
+ "sha256": "c50f66de7fb21397f3aa8abd11bd7e6ff615d2a6617f6eeff5e0c0cc07819d74",
+ "url": "https://github.com/bayramkotan/isnady-data/releases/download/db-2026-11-29/isnady-db-2026-11-29.zip"
 }
