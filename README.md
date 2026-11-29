@@ -65,7 +65,8 @@ isnady-data/
 │   │   │   └── eng.json  tur.json … one file per translation
 │   │   └── musnad_ahmad_ibn_hanbal/ …
 │   └── shia/
-│       └── al_kafi_al_kulayni/  man_la_yahduruhu_al_faqih_al_shaykh_al_saduq/  tahdhib_al_ahkam_al_shaykh_al_tusi/  al_istibsar_al_shaykh_al_tusi/  akhbar_al_rijal_al_kashshi/ …
+│       ├── al_kafi_al_kulayni/  man_la_yahduruhu_al_faqih_al_shaykh_al_saduq/  tahdhib_al_ahkam_al_shaykh_al_tusi/  al_istibsar_al_shaykh_al_tusi/  akhbar_al_rijal_al_kashshi/ …
+│       └── tahdhib_al_ahkam_al_shaykh_al_tusi/mashyakha.json   al-Tusi's roads (his Mashyakha), and al_istibsar_…/mashyakha.json
 ├── sahifa/                          the written sources (schema isnady-sahifa/1)
 │   ├── sunni/sahifat_hammam_ibn_munabbih.json …
 │   └── shia/kitab_ali_fi_al_kutub_al_shiiyya.json …
@@ -114,6 +115,8 @@ Folder: `hadith/sunni/`. The six books, the Muwatta and the Forties in Arabic an
 ## 📘 Shia hadith collections
 
 Folder: `hadith/shia/`. The Four Books: al-Kafi in its eight volumes with al-Majlisi's grade on nearly every hadith (*Mir'at al-'Uqul*, 13,931) and al-Behbudi's selection (*Sahih al-Kafi*), al-Saduq's *Man La Yahduruhu al-Faqih* and al-Tusi's *Tahdhib al-Ahkam* and *al-Istibsar* (in Arabic, from the OpenITI corpus); and fifteen more works of al-Saduq, al-Mufid, Ibn Qulawayh, al-Nu'mani, al-Tusi, al-Ahwazi and al-Muhsini, in Arabic and English.
+
+al-Saduq and al-Tusi name only the man they took a hadith from and give their own road to him at the end of the book, in their *Mashyakha*: al-Saduq's is the last entry of al-Faqih; al-Tusi's, which the OpenITI copies leave out, is beside each of his two books in `mashyakha.json` (`isnady-mashyakha/1`), his words from the printed edition. isnady draws these roads at the head of the chains ("رويته عن"); the books' texts are not changed.
 
 | Book | | Compiler | Hadith | Languages | Import id |
 |---|---|---|--:|---|---|
@@ -258,6 +261,22 @@ Each hadith: `n` its number as the book gives it, `sort` its place, `s` its chap
 
 </details>
 
+<details>
+<summary><b>mashyakha.json — <code>isnady-mashyakha/1</code></b></summary>
+
+```json
+{
+  "schema": "isnady-mashyakha/1", "book": "tahdhib",
+  "title": "Mashyakha of Tahdhib al-Ahkam — al-Tusi", "title_ar": "مشيخة تهذيب الأحكام",
+  "compiler": "al-Tusi (d. 460)", "edition": "…", "pages": "https://ar.lib.eshia.ir/27854/1/4",
+  "text": "قال محمد بن الحسن بن علي الطوسي … فما ذكرنا في هذا الكتاب عن محمد بن يعقوب الكليني فقد أخبرنا به …"
+}
+```
+
+The compiler's own text alone, as the printed edition gives it above the editor's line: the editor's notes, their numbers and his brackets are left out, nothing else. isnady reads each road ("وما ذكرته عن فلان فقد أخبرني به …") and draws it at the head of the chains of the book beside it.
+
+</details>
+
 ---
 
 ## 🔄 How it is made
@@ -267,6 +286,7 @@ Both are tools in the isnady repository:
 ```bash
 python tools/build_data_repo.py --mirror ~/Github/isnady-data   # convert every source into this repository
 python tools/publish_database.py ~/Github/isnady-data           # a ready database for a Release, and derived/
+python tools/build_mashyakha.py PAGES ~/Github/isnady-data      # al-Tusi's Mashyakha, from the edition's pages
 ```
 
 `publish_database.py` copies the database compactly, leaves out everything imported from a user's own files (they never leave that computer), zips it for a Release (`db-<date>`) and copies the saved computations into `derived/`, so they are not computed again for the same data.
@@ -284,6 +304,7 @@ Every book records its licence, and isnady shows them all under **Help → Licen
 | Riyad al-Salihin, al-Shama'il, Bulugh al-Maram, al-Adab al-Mufrad, Mishkat — text and English | sunnah.com, via AhmedBaset/hadith-json | not stated |
 | The Shia collections — text, English, grades | thaqalayn.net, via MohammedArab1/ThaqalaynAPI | not stated |
 | al-Saduq's Faqih, al-Tusi's Tahdhib and Istibsar; the Taqrib, al-Najashi's Rijal, al-Tusi's Rijal and Fihrist, al-Kashshi's Ikhtiyar; Ibn Hisham's Sira; al-Dhahabi's Siyar and Tadhkira | the OpenITI corpus | not stated |
+| al-Tusi's Mashyakha of al-Tahdhib and al-Istibsar | the printed edition (Dar al-Kutub al-Islamiyya; al-Tahdhib with the Sharh al-Mashyakha of Hasan al-Musawi al-Kharsan), as [lib.eshia.ir](https://lib.eshia.ir) gives it | not stated |
 | The Qur'an — the Arabic and the translations | fawazahmed0/quran-api; the Arabic from tanzil.net, the translations from Tanzil, QuranEnc and others, each named in catalog.json | The Unlicense (the collection); Tanzil's text verbatim, as its terms ask |
 
 isnady itself is MIT-licensed: [bayramkotan/isnady](https://github.com/bayramkotan/isnady).
