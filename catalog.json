@@ -488,6 +488,26 @@
    "size": 3441221
   },
   {
+   "id": "akhbar_al_rijal_al_kashshi",
+   "title": "Ikhtiyar Ma'rifat al-Rijal (its reports) — al-Kashshi",
+   "title_ar": "اختيار معرفة الرجال (أخباره)",
+   "kind": "hadith",
+   "tradition": "shia",
+   "format": "isnady",
+   "location": "hadith/shia/akhbar_al_rijal_al_kashshi/book.json",
+   "book": "kashshi",
+   "languages": [
+    "ara"
+   ],
+   "license": null,
+   "hadith": 1162,
+   "source_name": "isnady-data: Ikhtiyar Ma'rifat al-Rijal (its reports) — al-Kashshi",
+   "source_key": "isnady-kashshi",
+   "description": "The reports of al-Kashshi's book of men (al-Tusi's selection), each with its chain, under the man it is about: what the Imams and the companions said of the narrators. Arabic, as the OpenITI corpus has it; numbered as the edition numbers them.",
+   "sha256": "3b73c16ecb4151646d3856bc7566eb5ee0b2eb96923a37cffb4310e296bd96fa",
+   "size": 1112631
+  },
+  {
    "id": "uyun_akhbar_al_rida_al_shaykh_al_saduq",
    "title": "ʿUyun Akhbar al-Rida — al-Saduq",
    "title_ar": "عيون أخبار الرضا",
