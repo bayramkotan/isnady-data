@@ -4,12 +4,12 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/hadith%20collections-37-1D4777?style=for-the-badge" alt="collections">
-  <img src="https://img.shields.io/badge/hadith-126%2C308-A47E24?style=for-the-badge" alt="hadith">
+  <img src="https://img.shields.io/badge/hadith-126%2C321-A47E24?style=for-the-badge" alt="hadith">
   <img src="https://img.shields.io/badge/rijal%20works-5-5B6878?style=for-the-badge" alt="rijal">
   <img src="https://img.shields.io/badge/languages-9-14304F?style=for-the-badge" alt="languages">
 </p>
 
-isnady ships without hadith data. It reads it from a **data repository**, and this one is its default: everything isnady can read — **17 Sunni and 20 Shia hadith collections (126,308 hadith)** and **5 works on the narrators** — converted once into isnady's own format, each book in a folder named by its full title and its compiler. Nothing here has to be prepared by hand: isnady lists these books in **Settings → Data sources** and imports any of them with one click, or all of them at once.
+isnady ships without hadith data. It reads it from a **data repository**, and this one is its default: everything isnady can read — **17 Sunni and 20 Shia hadith collections (126,321 hadith)** and **5 works on the narrators** — converted once into isnady's own format, each book in a folder named by its full title and its compiler. Nothing here has to be prepared by hand: isnady lists these books in **Settings → Data sources** and imports any of them with one click, or all of them at once.
 
 <p align="center"><img src="https://raw.githubusercontent.com/bayramkotan/isnady/main/assets/screenshots/data-sources.png" alt="isnady — Settings → Data sources: this repository and its books, Sunni and Shia apart" width="760"></p>
 
@@ -122,8 +122,8 @@ al-Saduq and al-Tusi name only the man they took a hadith from and give their ow
 |---|---|---|--:|---|---|
 | **al-Kafi — al-Kulayni** | الكافي | al-Kulayni (d. 329) | 14,241 | Arabic, English | `al_kafi_al_kulayni` |
 | **Man La Yahduruhu al-Faqih — al-Saduq** | من لا يحضره الفقيه | al-Saduq (d. 381) | 5,967 | Arabic | `man_la_yahduruhu_al_faqih_al_shaykh_al_saduq` |
-| **Tahdhib al-Ahkam — al-Tusi** | تهذيب الأحكام | al-Tusi (d. 460) | 13,927 | Arabic | `tahdhib_al_ahkam_al_shaykh_al_tusi` |
-| **al-Istibsar — al-Tusi** | الاستبصار | al-Tusi (d. 460) | 5,506 | Arabic | `al_istibsar_al_shaykh_al_tusi` |
+| **Tahdhib al-Ahkam — al-Tusi** | تهذيب الأحكام | al-Tusi (d. 460) | 13,932 | Arabic | `tahdhib_al_ahkam_al_shaykh_al_tusi` |
+| **al-Istibsar — al-Tusi** | الاستبصار | al-Tusi (d. 460) | 5,514 | Arabic | `al_istibsar_al_shaykh_al_tusi` |
 | **Ikhtiyar Ma'rifat al-Rijal (its reports) — al-Kashshi** | اختيار معرفة الرجال (أخباره) | al-Kashshi (4th century), al-Tusi's selection | 1,162 | Arabic | `akhbar_al_rijal_al_kashshi` |
 | **ʿUyun Akhbar al-Rida — al-Saduq** | عيون أخبار الرضا | al-Saduq (d. 381) | 954 | Arabic, English | `uyun_akhbar_al_rida_al_shaykh_al_saduq` |
 | **al-Amali — al-Saduq** | الأمالي (الصدوق) | al-Saduq (d. 381) | 1,082 | Arabic, English | `al_amali_al_shaykh_al_saduq` |
@@ -140,7 +140,7 @@ al-Saduq and al-Tusi name only the man they took a hadith from and give their ow
 | **Kitab al-Mu'min — al-Ahwazi** | كتاب المؤمن | al-Husayn b. Sa'id al-Ahwazi | 201 | Arabic, English | `kitab_al_mumin_al_husayn_ibn_said_al_ahwazi` |
 | **Kitab al-Zuhd — al-Ahwazi** | كتاب الزهد | al-Husayn b. Sa'id al-Ahwazi | 290 | Arabic, English | `kitab_al_zuhd_al_husayn_ibn_said_al_ahwazi` |
 | **Mu'jam al-Ahadith al-Mu'tabara — al-Muhsini** | معجم الأحاديث المعتبرة | Asif al-Muhsini | 555 | Arabic, English | `mujam_al_ahadith_al_mutabara_asif_al_muhsini` |
-| | | **20 books** | **50,176** | | |
+| | | **20 books** | **50,189** | | |
 
 ## 👥 Narrators (rijal)
 
