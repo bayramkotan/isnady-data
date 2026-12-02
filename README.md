@@ -3,13 +3,13 @@
 <p align="center"><strong>The data of <a href="https://github.com/bayramkotan/isnady">isnady</a>: every hadith collection and rijal work it reads, Sunni and Shia, in one place and one format</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/hadith%20collections-37-1D4777?style=for-the-badge" alt="collections">
-  <img src="https://img.shields.io/badge/hadith-126%2C321-A47E24?style=for-the-badge" alt="hadith">
+  <img src="https://img.shields.io/badge/hadith%20collections-38-1D4777?style=for-the-badge" alt="collections">
+  <img src="https://img.shields.io/badge/hadith-135%2C176-A47E24?style=for-the-badge" alt="hadith">
   <img src="https://img.shields.io/badge/rijal%20works-5-5B6878?style=for-the-badge" alt="rijal">
   <img src="https://img.shields.io/badge/languages-9-14304F?style=for-the-badge" alt="languages">
 </p>
 
-isnady ships without hadith data. It reads it from a **data repository**, and this one is its default: everything isnady can read — **17 Sunni and 20 Shia hadith collections (126,321 hadith)** and **5 works on the narrators** — converted once into isnady's own format, each book in a folder named by its full title and its compiler. Nothing here has to be prepared by hand: isnady lists these books in **Settings → Data sources** and imports any of them with one click, or all of them at once.
+isnady ships without hadith data. It reads it from a **data repository**, and this one is its default: everything isnady can read — **18 Sunni and 20 Shia hadith collections (135,176 hadith)** and **5 works on the narrators** — converted once into isnady's own format, each book in a folder named by its full title and its compiler. Nothing here has to be prepared by hand: isnady lists these books in **Settings → Data sources** and imports any of them with one click, or all of them at once.
 
 <p align="center"><img src="https://raw.githubusercontent.com/bayramkotan/isnady/main/assets/screenshots/data-sources.png" alt="isnady — Settings → Data sources: this repository and its books, Sunni and Shia apart" width="760"></p>
 
@@ -89,7 +89,7 @@ isnady-data/
 
 ## 📗 Sunni hadith collections
 
-Folder: `hadith/sunni/`. The six books, the Muwatta and the Forties in Arabic and up to eight translations, with the grades of al-Albani, Shu'ayb al-Arna'ut, Zubair 'Ali Za'i and others where they graded them; Musnad Ahmad and Sunan al-Darimi in fully voweled Arabic; five more books in Arabic and English, by chapter.
+Folder: `hadith/sunni/`. The six books, the Muwatta and the Forties in Arabic and up to eight translations, with the grades of al-Albani, Shu'ayb al-Arna'ut, Zubair 'Ali Za'i and others where they graded them; Musnad Ahmad and Sunan al-Darimi in fully voweled Arabic; five more books in Arabic and English, by chapter; al-Hakim's al-Mustadrak in Arabic, with his own word on each hadith as its grade.
 
 | Book | | Compiler | Hadith | Languages | Import id |
 |---|---|---|--:|---|---|
@@ -110,7 +110,8 @@ Folder: `hadith/sunni/`. The six books, the Muwatta and the Forties in Arabic an
 | **Bulugh al-Maram** | بلوغ المرام | Ibn Hajar (d. 852) | 1,767 | Arabic, English | `bulugh_al_maram_ibn_hajar_al_asqalani` |
 | **al-Adab al-Mufrad** | الأدب المفرد | al-Bukhari (d. 256) | 1,326 | Arabic, English | `al_adab_al_mufrad_al_bukhari` |
 | **Mishkat al-Masabih** | مشكاة المصابيح | al-Khatib al-Tabrizi (d. 741) | 4,428 | Arabic, English | `mishkat_al_masabih_al_khatib_al_tabrizi` |
-| | | **17 books** | **76,132** | | |
+| **al-Mustadrak 'ala al-Sahihayn** | المستدرك على الصحيحين | al-Hakim al-Naysaburi (d. 405) | 8,855 | Arabic | `al_mustadrak_ala_al_sahihayn_al_hakim` |
+| | | **18 books** | **84,987** | | |
 
 ## 📘 Shia hadith collections
 
@@ -305,7 +306,7 @@ Every book records its licence, and isnady shows them all under **Help → Licen
 | Musnad Ahmad, Sunan al-Darimi — voweled text | Open Hadith Data | ODbL 1.0 (a database made from it stays under the ODbL) |
 | Riyad al-Salihin, al-Shama'il, Bulugh al-Maram, al-Adab al-Mufrad, Mishkat — text and English | sunnah.com, via AhmedBaset/hadith-json | not stated |
 | The Shia collections — text, English, grades | thaqalayn.net, via MohammedArab1/ThaqalaynAPI | not stated |
-| al-Saduq's Faqih, al-Tusi's Tahdhib and Istibsar; the Taqrib, al-Najashi's Rijal, al-Tusi's Rijal and Fihrist, al-Kashshi's Ikhtiyar; Ibn Hisham's Sira; al-Dhahabi's Siyar and Tadhkira; Ibn Hajar's Isaba and Ibn al-Athir's Usd al-Ghaba | the OpenITI corpus | not stated |
+| al-Hakim's Mustadrak; al-Saduq's Faqih, al-Tusi's Tahdhib and Istibsar; the Taqrib, al-Najashi's Rijal, al-Tusi's Rijal and Fihrist, al-Kashshi's Ikhtiyar; Ibn Hisham's Sira; al-Dhahabi's Siyar and Tadhkira; Ibn Hajar's Isaba and Ibn al-Athir's Usd al-Ghaba | the OpenITI corpus | not stated |
 | al-Tusi's Mashyakha of al-Tahdhib and al-Istibsar | the printed edition (Dar al-Kutub al-Islamiyya; al-Tahdhib with the Sharh al-Mashyakha of Hasan al-Musawi al-Kharsan), as [lib.eshia.ir](https://lib.eshia.ir) gives it | not stated |
 | The Qur'an — the Arabic and the translations | fawazahmed0/quran-api; the Arabic from tanzil.net, the translations from Tanzil, QuranEnc and others, each named in catalog.json | The Unlicense (the collection); Tanzil's text verbatim, as its terms ask |
 
