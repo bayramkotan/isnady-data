@@ -1,12 +1,16 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "schema": 8,
  "books": 43,
- "hadith": 241131,
- "texts": 416931,
+ "hadith": 241043,
+ "texts": 340747,
  "narrators": 17930,
  "grades": 87033,
  "sources": [
+  "al_isaba_fi_tamyiz_al_sahaba_ibn_hajar",
+  "al_jamia_fi_al_kutub_al_shiiyya",
+  "al_kitaba_fi_al_asanid_ahl_al_sunna",
+  "al_mukataba_maa_al_aimma",
   "al_sahifa_al_sadiqa_abd_allah_ibn_amr",
   "al_sira_al_nabawiyya_ibn_hisham",
   "isnady-abudawud",
@@ -52,14 +56,23 @@
   "isnady-tirmidhi",
   "isnady-uyun",
   "isnady-zuhd",
+  "kitab_al_sadaqa_abi_bakr",
+  "kitab_ali_fi_al_kutub_al_shiiyya",
+  "kitab_amr_ibn_hazm",
+  "mushaf_fatima_fi_al_kutub_al_shiiyya",
   "openiti-kashshi",
   "openiti-najashi",
   "openiti-taqrib",
   "openiti-tusi-fihrist",
-  "openiti-tusi-rijal"
+  "openiti-tusi-rijal",
+  "sahifat_ali_ibn_abi_talib",
+  "sahifat_hammam_ibn_munabbih",
+  "siyar_alam_al_nubala_al_dhahabi",
+  "tadhkirat_al_huffaz_al_dhahabi",
+  "usd_al_ghaba_ibn_al_athir"
  ],
- "file": "isnady-db-2026-12-10.zip",
- "size": 625951697,
- "sha256": "b862547b897326f74df6cf99bb830ece9858e82d048b093b4d7f1049f1b126ce",
- "url": "https://github.com/bayramkotan/isnady-data/releases/download/db-2026-12-10/isnady-db-2026-12-10.zip"
+ "file": "isnady-db-2026-12-11.zip",
+ "size": 449514334,
+ "sha256": "09d13131e7a2859632bf23f9027c4d0bfb024c182efc4500b87f6aed1462b5fc",
+ "url": "https://github.com/bayramkotan/isnady-data/releases/download/db-2026-12-11/isnady-db-2026-12-11.zip"
 }

@@ -1,0 +1,754 @@
+{
+ "format": 1,
+ "date": "2026-12-11",
+ "schema": 8,
+ "base": "https://github.com/bayramkotan/isnady-data/releases/download/db-2026-12-11/",
+ "core": {
+  "file": "pack-core.zip",
+  "size": 15217938,
+  "sha256": "040ad899514a0f7dd2659ad70e4e1cbeaaedb0950968a91cd98b52d0aa9fdd7c",
+  "unpacked": 67674112,
+  "narrators": 17930,
+  "works": 19
+ },
+ "books": {
+  "bukhari": {
+   "file": "pack-bukhari.zip",
+   "size": 3185182,
+   "sha256": "7afd27ca8ef3c3f20d85b9b1cc5b3b0f7f4c24be1b2a39d861eefa8b43239084",
+   "unpacked": 17489920,
+   "name": "Sahih al-Bukhari",
+   "source": "isnady-bukhari",
+   "hadith": 7583,
+   "languages": {
+    "English": {
+     "file": "pack-bukhari-english.zip",
+     "size": 1337603,
+     "sha256": "954e492f4d9d702dcec5ab9176919aac338c54d1095de8919f9dd5727df557d4",
+     "unpacked": 4780032,
+     "texts": 7580
+    },
+    "Turkish": {
+     "file": "pack-bukhari-turkish.zip",
+     "size": 3041741,
+     "sha256": "ea259783271f93f3b3302330d5bdeb9c4cc9e58120519bbd480aa414fc7a04ad",
+     "unpacked": 11223040,
+     "texts": 7521
+    }
+   }
+  },
+  "muslim": {
+   "file": "pack-muslim.zip",
+   "size": 3678251,
+   "sha256": "85ab9088e9b688621e08d0368c5d4ecaecf84db430c45caced5ee81937e34e30",
+   "unpacked": 22179840,
+   "name": "Sahih Muslim",
+   "source": "isnady-muslim",
+   "hadith": 7467,
+   "languages": {
+    "English": {
+     "file": "pack-muslim-english.zip",
+     "size": 1005486,
+     "sha256": "98a358db7d068ed93e52f2d4f8a4b431ad1e8ada0c8d8365e72f692440790aff",
+     "unpacked": 3756032,
+     "texts": 7360
+    },
+    "Turkish": {
+     "file": "pack-muslim-turkish.zip",
+     "size": 1834414,
+     "sha256": "971e9dd9bbd6a298e191c5e4f230f6dd4a1b32032942820cf1687bbb0f3104e4",
+     "unpacked": 7004160,
+     "texts": 7380
+    }
+   }
+  },
+  "abudawud": {
+   "file": "pack-abudawud.zip",
+   "size": 2695225,
+   "sha256": "379cd08eb1e00bd55521333ce2c94dce86e737dc516fc68d0f46c9a1aa251f5d",
+   "unpacked": 14016512,
+   "name": "Sunan Abi Dawud",
+   "source": "isnady-abudawud",
+   "hadith": 5274,
+   "languages": {
+    "English": {
+     "file": "pack-abudawud-english.zip",
+     "size": 736365,
+     "sha256": "7d56da1bcb710bfb12bab62066e5b3214e0e0845e7fcd617969fe92871f853c9",
+     "unpacked": 2560000,
+     "texts": 5272
+    },
+    "Turkish": {
+     "file": "pack-abudawud-turkish.zip",
+     "size": 1011916,
+     "sha256": "9b12506c394e66dcfcf9d26f3a8b6ab2a42c46fb4233973d1895625f2249aa33",
+     "unpacked": 3293184,
+     "texts": 5266
+    }
+   }
+  },
+  "tirmidhi": {
+   "file": "pack-tirmidhi.zip",
+   "size": 2204134,
+   "sha256": "79951d3fedb2b05d5985b1a8e7472a647a75de2b957fbb7c11b849dc745b05ae",
+   "unpacked": 12754944,
+   "name": "Jami' al-Tirmidhi",
+   "source": "isnady-tirmidhi",
+   "hadith": 3992,
+   "languages": {
+    "English": {
+     "file": "pack-tirmidhi-english.zip",
+     "size": 536632,
+     "sha256": "ad10775a12ae190cf49a0d63d2ab9e2690d665eaddeae75e710306f351f4f63b",
+     "unpacked": 1851392,
+     "texts": 3926
+    },
+    "Turkish": {
+     "file": "pack-tirmidhi-turkish.zip",
+     "size": 790891,
+     "sha256": "fe864f813bc6d52b13fc574c27e38c13b4890e945338022181b7f03e54fdd834",
+     "unpacked": 3088384,
+     "texts": 3769
+    }
+   }
+  },
+  "nasai": {
+   "file": "pack-nasai.zip",
+   "size": 2578667,
+   "sha256": "bf0375c241c10971a18cbef0e66cbbbab8507e725554b99ad9d85deee834ecfb",
+   "unpacked": 14053376,
+   "name": "Sunan al-Nasa'i",
+   "source": "isnady-nasai",
+   "hadith": 5765,
+   "languages": {
+    "English": {
+     "file": "pack-nasai-english.zip",
+     "size": 609166,
+     "sha256": "658c9fcf65d53a9a1da8179c6eca07d91a45c913680f644a72edbc0e7a551da3",
+     "unpacked": 2424832,
+     "texts": 5679
+    },
+    "Turkish": {
+     "file": "pack-nasai-turkish.zip",
+     "size": 85112,
+     "sha256": "7bfcee23ab892f4a1fa1a2929d879fd2effb2029365f4cc8f5338a987f804445",
+     "unpacked": 364544,
+     "texts": 629
+    }
+   }
+  },
+  "ibnmajah": {
+   "file": "pack-ibnmajah.zip",
+   "size": 2144473,
+   "sha256": "cfaa1a025b71c4061bb55c194999be779ed674ac32b12074a90b7b06efc0c581",
+   "unpacked": 11534336,
+   "name": "Sunan Ibn Majah",
+   "source": "isnady-ibnmajah",
+   "hadith": 4343,
+   "languages": {
+    "English": {
+     "file": "pack-ibnmajah-english.zip",
+     "size": 492909,
+     "sha256": "8d0541c98361d925e96c04dd374f52dd88e950599724e4fea78b10f7f6bf62ab",
+     "unpacked": 1740800,
+     "texts": 4340
+    },
+    "Turkish": {
+     "file": "pack-ibnmajah-turkish.zip",
+     "size": 1115862,
+     "sha256": "daf227f1e516e4a8c33856248c2443158b177adab7f0c0d3fb44b9b5da2e3c32",
+     "unpacked": 4026368,
+     "texts": 4319
+    }
+   }
+  },
+  "malik": {
+   "file": "pack-malik.zip",
+   "size": 640046,
+   "sha256": "27c50920ad7273ba6b8d04223ff4ffdc1b03185ae9390b64010f155816ded4c0",
+   "unpacked": 3563520,
+   "name": "Muwatta Malik",
+   "source": "isnady-malik",
+   "hadith": 1858,
+   "languages": {
+    "English": {
+     "file": "pack-malik-english.zip",
+     "size": 355551,
+     "sha256": "50a58f2c6e55200a0b68dd65534205e1222bd7a5d16c17cf69033db2b0f11f54",
+     "unpacked": 1454080,
+     "texts": 1818
+    },
+    "Turkish": {
+     "file": "pack-malik-turkish.zip",
+     "size": 236493,
+     "sha256": "74b9d703c4884883588bc567c0c14f5c89840ee61c5613d1cc9aa91564b8602a",
+     "unpacked": 790528,
+     "texts": 1558
+    }
+   }
+  },
+  "nawawi": {
+   "file": "pack-nawawi.zip",
+   "size": 19968,
+   "sha256": "bd13ccbd03275627c34c678167727fd8bb16994b0984668fb696483b695facfb",
+   "unpacked": 188416,
+   "name": "Forty Hadith of al-Nawawi",
+   "source": "isnady-nawawi",
+   "hadith": 42,
+   "languages": {
+    "English": {
+     "file": "pack-nawawi-english.zip",
+     "size": 11738,
+     "sha256": "4f0884dc73ce5a8ab60633fdf36e22aac425f37eee047c8e09a49761839e2311",
+     "unpacked": 73728,
+     "texts": 42
+    },
+    "Turkish": {
+     "file": "pack-nawawi-turkish.zip",
+     "size": 9877,
+     "sha256": "ed90842d717b9c6669233dbb5d5b8e3bb3eb7fd60df773842eca1319ae1c5850",
+     "unpacked": 61440,
+     "texts": 42
+    }
+   }
+  },
+  "qudsi": {
+   "file": "pack-qudsi.zip",
+   "size": 19888,
+   "sha256": "2a585fa343deef46b48b3ae1a047e0fcfb3f36eee8693189e88f9683156637de",
+   "unpacked": 196608,
+   "name": "Forty Hadith Qudsi",
+   "source": "isnady-qudsi",
+   "hadith": 40,
+   "languages": {
+    "English": {
+     "file": "pack-qudsi-english.zip",
+     "size": 12829,
+     "sha256": "7070665fc7d4cf64e83727291ce2195d08bb3eb3ed7f46385715365aa7a13341",
+     "unpacked": 81920,
+     "texts": 40
+    }
+   }
+  },
+  "dehlawi": {
+   "file": "pack-dehlawi.zip",
+   "size": 8976,
+   "sha256": "7ce7158d399490304b7786f03b7e9ede4a8fc549f554a08f36b23730e5a2565d",
+   "unpacked": 139264,
+   "name": "Forty Hadith of Shah Waliullah Dehlawi",
+   "source": "isnady-dehlawi",
+   "hadith": 40,
+   "languages": {
+    "English": {
+     "file": "pack-dehlawi-english.zip",
+     "size": 3085,
+     "sha256": "713b31ecc261aa233a666803a9525eb2094683dddc1d24d3d7a6fa9f69e637c9",
+     "unpacked": 36864,
+     "texts": 40
+    }
+   }
+  },
+  "ahmad": {
+   "file": "pack-ahmad.zip",
+   "size": 9065491,
+   "sha256": "1b27bf7348a567564c1c9a87800f06e7118e1f179d3183946cf3726d1dc270d2",
+   "unpacked": 52133888,
+   "name": "Musnad Ahmad ibn Hanbal",
+   "source": "isnady-ahmad",
+   "hadith": 26363,
+   "languages": {}
+  },
+  "darimi": {
+   "file": "pack-darimi.zip",
+   "size": 1134235,
+   "sha256": "d1078e90b0bcda11b991a50d7e22df8f8844d1293b9626f12c58800fd1a6fb25",
+   "unpacked": 5935104,
+   "name": "Sunan al-Darimi",
+   "source": "isnady-darimi",
+   "hadith": 3367,
+   "languages": {}
+  },
+  "riyad": {
+   "file": "pack-riyad.zip",
+   "size": 385707,
+   "sha256": "337d074f9714ef6eaccf7354d38a21b8cf58d56cd0a8895c200ef9d1d033b48f",
+   "unpacked": 1687552,
+   "name": "Riyad al-Salihin",
+   "source": "isnady-riyad",
+   "hadith": 1896,
+   "languages": {
+    "English": {
+     "file": "pack-riyad-english.zip",
+     "size": 309456,
+     "sha256": "08353816d46b77d93e4ac39da52a71cbb5f3fd65c7dc43daa13b7c452365bc04",
+     "unpacked": 1097728,
+     "texts": 1896
+    }
+   }
+  },
+  "shamail": {
+   "file": "pack-shamail.zip",
+   "size": 161712,
+   "sha256": "2ec653f8864fd471ffd0823eb421e3b750ab7c9fb643d205194372d5a6541ac9",
+   "unpacked": 946176,
+   "name": "al-Shama'il al-Muhammadiyya",
+   "source": "isnady-shamail",
+   "hadith": 402,
+   "languages": {
+    "English": {
+     "file": "pack-shamail-english.zip",
+     "size": 50962,
+     "sha256": "eb0ccc8f58229538154f529d082d29e62955a5959774b8ca7bc4d126d2408a60",
+     "unpacked": 204800,
+     "texts": 402
+    }
+   }
+  },
+  "bulugh": {
+   "file": "pack-bulugh.zip",
+   "size": 452168,
+   "sha256": "6dc5feef8ae14cc97f07a9d70e2aa6b8fd340068425ea86d2b994e912abc616d",
+   "unpacked": 2138112,
+   "name": "Bulugh al-Maram",
+   "source": "isnady-bulugh",
+   "hadith": 1767,
+   "languages": {
+    "English": {
+     "file": "pack-bulugh-english.zip",
+     "size": 174462,
+     "sha256": "71693dfec8a1b4fac806ca1a4afea8ef72b948128bf0d738934ee91a22fc25e8",
+     "unpacked": 577536,
+     "texts": 1767
+    }
+   }
+  },
+  "adab": {
+   "file": "pack-adab.zip",
+   "size": 488696,
+   "sha256": "9610a30ba2c30e1640dd44adae0561d4b57bc1ad381135795259dfcc91832e5a",
+   "unpacked": 2551808,
+   "name": "al-Adab al-Mufrad",
+   "source": "isnady-adab",
+   "hadith": 1326,
+   "languages": {
+    "English": {
+     "file": "pack-adab-english.zip",
+     "size": 170688,
+     "sha256": "76251a0caa1e7a65fed7c50a9ca92060d9691495738ad22d781fdd68fdfe4fab",
+     "unpacked": 569344,
+     "texts": 1326
+    }
+   }
+  },
+  "mishkat": {
+   "file": "pack-mishkat.zip",
+   "size": 924411,
+   "sha256": "f9daf356a7fd15947941c6dd55f43c19ddfc0a6190ace0c11fc4462d09203d9a",
+   "unpacked": 4755456,
+   "name": "Mishkat al-Masabih",
+   "source": "isnady-mishkat",
+   "hadith": 4428,
+   "languages": {
+    "English": {
+     "file": "pack-mishkat-english.zip",
+     "size": 622947,
+     "sha256": "304b08dd1e661de38722528a55cb984b692f55bedb33e07735c727edb5827b62",
+     "unpacked": 2125824,
+     "texts": 4428
+    }
+   }
+  },
+  "mustadrak": {
+   "file": "pack-mustadrak.zip",
+   "size": 4182993,
+   "sha256": "b54b5acf276d50e529221c8e80efdbeda57757c7412e36bf58b090103b8f5d0a",
+   "unpacked": 19640320,
+   "name": "al-Mustadrak 'ala al-Sahihayn",
+   "source": "isnady-mustadrak",
+   "hadith": 8855,
+   "languages": {}
+  },
+  "sunan-kubra": {
+   "file": "pack-sunan-kubra.zip",
+   "size": 11048131,
+   "sha256": "3e7d64e4d415bdb17011d7eb2e1ef7e1ca3d9ec992eaf35cce404400cbfa47f3",
+   "unpacked": 51838976,
+   "name": "al-Sunan al-Kubra — al-Bayhaqi",
+   "source": "isnady-sunan-kubra",
+   "hadith": 22008,
+   "languages": {}
+  },
+  "musannaf-ibn-abi-shayba": {
+   "file": "pack-musannaf-ibn-abi-shayba.zip",
+   "size": 8385476,
+   "sha256": "8a68a0460e56b807e9d5e8c9f4287f8846cd117eb2d175b4706af4f42c52bfd7",
+   "unpacked": 32391168,
+   "name": "al-Musannaf — Ibn Abi Shayba",
+   "source": "isnady-musannaf-ibn-abi-shayba",
+   "hadith": 37862,
+   "languages": {}
+  },
+  "musannaf-abd-al-razzaq": {
+   "file": "pack-musannaf-abd-al-razzaq.zip",
+   "size": 4598619,
+   "sha256": "207939949125ec235c793d18ece2cdfc69c5176c222226da0c73991a9f159fd8",
+   "unpacked": 18456576,
+   "name": "al-Musannaf — 'Abd al-Razzaq",
+   "source": "isnady-musannaf-abd-al-razzaq",
+   "hadith": 21056,
+   "languages": {}
+  },
+  "ibn-khuzayma": {
+   "file": "pack-ibn-khuzayma.zip",
+   "size": 1681543,
+   "sha256": "fb6e7f229d18490cf9277ccecec334847b9f656560b463da299c74adb4227c84",
+   "unpacked": 7688192,
+   "name": "Sahih Ibn Khuzayma",
+   "source": "isnady-ibn-khuzayma",
+   "hadith": 3069,
+   "languages": {}
+  },
+  "tabarani-kabir": {
+   "file": "pack-tabarani-kabir.zip",
+   "size": 8158263,
+   "sha256": "029d0b68998f96c428e774957fc47a917dacff399d27972aecd93afed8d9a3d6",
+   "unpacked": 37179392,
+   "name": "al-Mu'jam al-Kabir — al-Tabarani",
+   "source": "isnady-tabarani-kabir",
+   "hadith": 22051,
+   "languages": {}
+  },
+  "kafi": {
+   "file": "pack-kafi.zip",
+   "size": 5278187,
+   "sha256": "b294502c9efae59004a7ec22932bbb8057ab9d6628e9579681e762ebd2059606",
+   "unpacked": 30711808,
+   "name": "al-Kafi — al-Kulayni",
+   "source": "isnady-kafi",
+   "hadith": 14241,
+   "languages": {
+    "English": {
+     "file": "pack-kafi-english.zip",
+     "size": 2831120,
+     "sha256": "18058e37529c9e1c6c3531c2fcec4ef003edde312f8eff453f9e281cc44a81e0",
+     "unpacked": 12169216,
+     "texts": 14241
+    }
+   }
+  },
+  "faqih": {
+   "file": "pack-faqih.zip",
+   "size": 1455139,
+   "sha256": "dab402b4d53fa6985fc03d5f42491e58a127edd8f16912644ae0797d1c69729c",
+   "unpacked": 6025216,
+   "name": "Man La Yahduruhu al-Faqih — al-Saduq",
+   "source": "isnady-faqih",
+   "hadith": 5967,
+   "languages": {}
+  },
+  "tahdhib": {
+   "file": "pack-tahdhib.zip",
+   "size": 4298260,
+   "sha256": "6fd5b072e4d9509ce4a1df3c4f3b50cdc7eb0e1f20bb12d9018f7425e767ecb1",
+   "unpacked": 19296256,
+   "name": "Tahdhib al-Ahkam — al-Tusi",
+   "source": "isnady-tahdhib",
+   "hadith": 13932,
+   "languages": {}
+  },
+  "istibsar": {
+   "file": "pack-istibsar.zip",
+   "size": 1767162,
+   "sha256": "78f5493a88f871ff0076ef79b84ebe8e9645a6139a7a96ba0717b041b8203c22",
+   "unpacked": 8216576,
+   "name": "al-Istibsar — al-Tusi",
+   "source": "isnady-istibsar",
+   "hadith": 5514,
+   "languages": {}
+  },
+  "kashshi": {
+   "file": "pack-kashshi.zip",
+   "size": 494182,
+   "sha256": "61d7c972c62c33f7d159942a380378214d0c56815deb7bd659b7519ad467cc84",
+   "unpacked": 2134016,
+   "name": "Ikhtiyar Ma'rifat al-Rijal (its reports) — al-Kashshi",
+   "source": "isnady-kashshi",
+   "hadith": 1162,
+   "languages": {}
+  },
+  "uyun": {
+   "file": "pack-uyun.zip",
+   "size": 669723,
+   "sha256": "85b46ccb6e9ef57e682b7ea011cccc734c5003624930b8eb6e6521583e2b44e9",
+   "unpacked": 3772416,
+   "name": "ʿUyun Akhbar al-Rida — al-Saduq",
+   "source": "isnady-uyun",
+   "hadith": 954,
+   "languages": {
+    "English": {
+     "file": "pack-uyun-english.zip",
+     "size": 474867,
+     "sha256": "032c71b62b8482de273291f81b481d24b90820cd8708d9ddca7bb6e9735ee0d4",
+     "unpacked": 1802240,
+     "texts": 954
+    }
+   }
+  },
+  "amali-saduq": {
+   "file": "pack-amali-saduq.zip",
+   "size": 641293,
+   "sha256": "a872f954b8d415f5adc7b0dad4f89caff4dafca61f5ea746a3539177a59c662a",
+   "unpacked": 3026944,
+   "name": "al-Amali — al-Saduq",
+   "source": "isnady-amali-saduq",
+   "hadith": 1082,
+   "languages": {
+    "English": {
+     "file": "pack-amali-saduq-english.zip",
+     "size": 455157,
+     "sha256": "c4d8ce4917673d1dd7e7b11266848ba09469c39f28abaf640497001def7d85a0",
+     "unpacked": 1708032,
+     "texts": 1079
+    }
+   }
+  },
+  "khisal": {
+   "file": "pack-khisal.zip",
+   "size": 642083,
+   "sha256": "829fcd6e3c58caacc9e5996aa70ee1a8e7a553482d1baaf9981d27b714bcd433",
+   "unpacked": 2953216,
+   "name": "al-Khisal — al-Saduq",
+   "source": "isnady-khisal",
+   "hadith": 1282,
+   "languages": {
+    "English": {
+     "file": "pack-khisal-english.zip",
+     "size": 424036,
+     "sha256": "91c89656e3b1ad268af0b239cd8db6beeece8527ca2803b70a091c7535fe2137",
+     "unpacked": 1720320,
+     "texts": 1282
+    }
+   }
+  },
+  "tawhid": {
+   "file": "pack-tawhid.zip",
+   "size": 354044,
+   "sha256": "b815c509ae44aa73fd7f89586d956a5f49617b3e96c84802f95512755115c76b",
+   "unpacked": 1699840,
+   "name": "al-Tawhid — al-Saduq",
+   "source": "isnady-tawhid",
+   "hadith": 575,
+   "languages": {
+    "English": {
+     "file": "pack-tawhid-english.zip",
+     "size": 286691,
+     "sha256": "6f9bc74d43f016933310ba23bd4f852ea21a860a794ee5dbbbd2731aa29c5923",
+     "unpacked": 1114112,
+     "texts": 575
+    }
+   }
+  },
+  "maani": {
+   "file": "pack-maani.zip",
+   "size": 373023,
+   "sha256": "8fd22dcb8374ca862a2d8de8762e562f7b5f4e4947a9d3695b7674917c10705e",
+   "unpacked": 1781760,
+   "name": "Ma'ani al-Akhbar — al-Saduq",
+   "source": "isnady-maani",
+   "hadith": 832,
+   "languages": {
+    "English": {
+     "file": "pack-maani-english.zip",
+     "size": 245810,
+     "sha256": "d2f64f364c32a0490f4e4add330d313a6e0ace7975b7b9ef95ff48b77ae566ba",
+     "unpacked": 1052672,
+     "texts": 829
+    }
+   }
+  },
+  "thawab": {
+   "file": "pack-thawab.zip",
+   "size": 415331,
+   "sha256": "228941da23884c29c042669e5b125df6d26a0e2a4429095131c3d68bbb0450af",
+   "unpacked": 2465792,
+   "name": "Thawab al-A'mal wa 'Iqab al-A'mal — al-Saduq",
+   "source": "isnady-thawab",
+   "hadith": 1107,
+   "languages": {
+    "English": {
+     "file": "pack-thawab-english.zip",
+     "size": 160026,
+     "sha256": "8b993e5cfc156c75350aaed7f8ed3003e6d5b8461b7169c4fb683c6dedef7e8d",
+     "unpacked": 634880,
+     "texts": 1107
+    }
+   }
+  },
+  "sifat-shia": {
+   "file": "pack-sifat-shia.zip",
+   "size": 38821,
+   "sha256": "0075f98b5cf155f0cebc534501d85a657f912cff2c6282fe7771126d5a157323",
+   "unpacked": 299008,
+   "name": "Sifat al-Shi'a — al-Saduq",
+   "source": "isnady-sifat-shia",
+   "hadith": 71,
+   "languages": {
+    "English": {
+     "file": "pack-sifat-shia-english.zip",
+     "size": 23548,
+     "sha256": "35f460053d644919e041085465b89fafbc6658051f3a2c79a390d57363d60398",
+     "unpacked": 110592,
+     "texts": 71
+    }
+   }
+  },
+  "fadail-shia": {
+   "file": "pack-fadail-shia.zip",
+   "size": 28528,
+   "sha256": "7afbaaf361083d0563f24d27c67934a6e7d5029a00c70f8350831bc67078da38",
+   "unpacked": 225280,
+   "name": "Fada'il al-Shi'a — al-Saduq",
+   "source": "isnady-fadail-shia",
+   "hadith": 45,
+   "languages": {
+    "English": {
+     "file": "pack-fadail-shia-english.zip",
+     "size": 19821,
+     "sha256": "fd5848b308a83df27a86d5a75555a5e1a8b5429036babe2d15d2ffad93146d96",
+     "unpacked": 98304,
+     "texts": 45
+    }
+   }
+  },
+  "amali-mufid": {
+   "file": "pack-amali-mufid.zip",
+   "size": 239675,
+   "sha256": "a624f7715cf483b7aad76efe02c883cea38bad93947e62110866a26ce03249cd",
+   "unpacked": 1159168,
+   "name": "al-Amali — al-Mufid",
+   "source": "isnady-amali-mufid",
+   "hadith": 387,
+   "languages": {
+    "English": {
+     "file": "pack-amali-mufid-english.zip",
+     "size": 179799,
+     "sha256": "19262fd9d6e3ecebdc7193973306f9648965f305232ae18c3cf3ad5e8c360499",
+     "unpacked": 671744,
+     "texts": 387
+    }
+   }
+  },
+  "kamil-ziyarat": {
+   "file": "pack-kamil-ziyarat.zip",
+   "size": 361399,
+   "sha256": "79a3bc0b70ec1d2e2650281c194a9a679cfc601f3a65a9494a9d0af088cd94f3",
+   "unpacked": 2256896,
+   "name": "Kamil al-Ziyarat — Ibn Qulawayh",
+   "source": "isnady-kamil-ziyarat",
+   "hadith": 750,
+   "languages": {
+    "English": {
+     "file": "pack-kamil-ziyarat-english.zip",
+     "size": 204864,
+     "sha256": "cca42b3370d4da98cf857e0ee3fc9227a20556014a56adacd6f878d3d9b22267",
+     "unpacked": 978944,
+     "texts": 750
+    }
+   }
+  },
+  "ghayba-numani": {
+   "file": "pack-ghayba-numani.zip",
+   "size": 246326,
+   "sha256": "a67cc414106246f3ccf45b378f6df9153488e8c21530b28bdeae66aa6a4865f7",
+   "unpacked": 1163264,
+   "name": "Kitab al-Ghayba — al-Nu'mani",
+   "source": "isnady-ghayba-numani",
+   "hadith": 468,
+   "languages": {
+    "English": {
+     "file": "pack-ghayba-numani-english.zip",
+     "size": 146136,
+     "sha256": "cdbc693c403afa4193aab90e2a4f0d1b15af675d7ed16603986841c78560a5d8",
+     "unpacked": 593920,
+     "texts": 468
+    }
+   }
+  },
+  "ghayba-tusi": {
+   "file": "pack-ghayba-tusi.zip",
+   "size": 312507,
+   "sha256": "c6a37474c91c5ef144576fd7d3e7b9d6680c834f25fe8638ae725488b83752eb",
+   "unpacked": 1310720,
+   "name": "Kitab al-Ghayba — al-Tusi",
+   "source": "isnady-ghayba-tusi",
+   "hadith": 774,
+   "languages": {
+    "English": {
+     "file": "pack-ghayba-tusi-english.zip",
+     "size": 242118,
+     "sha256": "88138e596da73acfd5bbf08ea333c17503c202afc8998ba2953d29154134d5eb",
+     "unpacked": 839680,
+     "texts": 774
+    }
+   }
+  },
+  "mumin": {
+   "file": "pack-mumin.zip",
+   "size": 43026,
+   "sha256": "336f604d10f34faceec31b3077a2ed9716f80d679d3017e8c91893502a49dbdc",
+   "unpacked": 270336,
+   "name": "Kitab al-Mu'min — al-Ahwazi",
+   "source": "isnady-mumin",
+   "hadith": 201,
+   "languages": {
+    "English": {
+     "file": "pack-mumin-english.zip",
+     "size": 32928,
+     "sha256": "4d52c1b2d61b83f6d0dc60c1cba08583bc329b765c41e2435db4fdd1894285ab",
+     "unpacked": 139264,
+     "texts": 201
+    }
+   }
+  },
+  "zuhd": {
+   "file": "pack-zuhd.zip",
+   "size": 83882,
+   "sha256": "c0ad61f338bafe704f2292f2fb20c0177a036d4580c5456904036d22ad2ba11e",
+   "unpacked": 434176,
+   "name": "Kitab al-Zuhd — al-Ahwazi",
+   "source": "isnady-zuhd",
+   "hadith": 290,
+   "languages": {
+    "English": {
+     "file": "pack-zuhd-english.zip",
+     "size": 69781,
+     "sha256": "91a414e19d8e40bcb49439e7c017cc027700a012d13873273839a94ef1ae1f4c",
+     "unpacked": 258048,
+     "texts": 290
+    }
+   }
+  },
+  "mujam-mutabara": {
+   "file": "pack-mujam-mutabara.zip",
+   "size": 198822,
+   "sha256": "270fc1aa04055ac691377827a4f41727a3a21f3e35812bdbe0873fc87a193b4a",
+   "unpacked": 987136,
+   "name": "Mu'jam al-Ahadith al-Mu'tabara — al-Muhsini",
+   "source": "isnady-mujam-mutabara",
+   "hadith": 555,
+   "languages": {
+    "English": {
+     "file": "pack-mujam-mutabara-english.zip",
+     "size": 134927,
+     "sha256": "4713fdd7adc6136fb8af8d5f364e4312a0fa048ff8f6654b3d2ab99a593f77b5",
+     "unpacked": 512000,
+     "texts": 555
+    }
+   }
+  }
+ },
+ "mirrors": {
+  "kotan-tech": "https://github.com/kotan-tech/isnady-data/releases/download/db-2026-12-11/",
+  "isnady.net": "https://isnady.net/data/packs/"
+ }
+}
