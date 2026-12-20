@@ -3,13 +3,13 @@
 <p align="center"><strong>The data of <a href="https://github.com/bayramkotan/isnady">isnady</a>: every hadith collection and rijal work it reads, Sunni and Shia, in one place and one format</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/hadith%20collections-43-1D4777?style=for-the-badge" alt="collections">
-  <img src="https://img.shields.io/badge/hadith-241%2C222-A47E24?style=for-the-badge" alt="hadith">
+  <img src="https://img.shields.io/badge/hadith%20collections-165-1D4777?style=for-the-badge" alt="collections">
+  <img src="https://img.shields.io/badge/hadith-395%2C054-A47E24?style=for-the-badge" alt="hadith">
   <img src="https://img.shields.io/badge/rijal%20works-5-5B6878?style=for-the-badge" alt="rijal">
   <img src="https://img.shields.io/badge/languages-9-14304F?style=for-the-badge" alt="languages">
 </p>
 
-isnady ships without hadith data. It reads it from a **data repository**, and this one is its default: everything isnady can read — **23 Sunni and 20 Shia hadith collections (241,222 hadith)** and **5 works on the narrators** — converted once into isnady's own format, each book in a folder named by its full title and its compiler. Nothing here has to be prepared by hand: isnady lists these books in **Settings → Data sources** and imports any of them with one click, or all of them at once.
+isnady ships without hadith data. It reads it from a **data repository**, and this one is its default: everything isnady can read — **145 Sunni and 20 Shia hadith collections (395,054 hadith)** and **5 works on the narrators** — converted once into isnady's own format, each book in a folder named by its full title and its compiler. Nothing here has to be prepared by hand: isnady lists these books in **Settings → Data sources** and imports any of them with one click, or all of them at once.
 
 <p align="center"><img src="https://raw.githubusercontent.com/bayramkotan/isnady/main/assets/screenshots/data-sources.png" alt="isnady — Settings → Data sources: this repository and its books, Sunni and Shia apart" width="760"></p>
 
@@ -89,7 +89,7 @@ isnady-data/
 
 ## 📗 Sunni hadith collections
 
-Folder: `hadith/sunni/`. The six books, the Muwatta and the Forties in Arabic and up to eight translations, with the grades of al-Albani, Shu'ayb al-Arna'ut, Zubair 'Ali Za'i and others where they graded them; Musnad Ahmad and Sunan al-Darimi in fully voweled Arabic; five more books in Arabic and English, by chapter; al-Hakim's al-Mustadrak in Arabic, with his own word on each hadith as its grade.
+Folder: `hadith/sunni/`. The six books, the Muwatta and the Forties in Arabic and up to eight translations, with the grades of al-Albani, Shu'ayb al-Arna'ut, Zubair 'Ali Za'i and others where they graded them; Musnad Ahmad and Sunan al-Darimi in fully voweled Arabic; five more books in Arabic and English, by chapter; al-Hakim's al-Mustadrak in Arabic, with his own word on each hadith as its grade; and the books after them in Arabic, from hadith-kg (Ibn Hibban, al-Nasa'i's Kubra, al-Daraqutni, the musnads, al-Tabarani's Awsat and Saghir, the mu'jams, ajza' and amali), each hadith with its page in the printed edition.
 
 | Book | | Compiler | Hadith | Languages | Import id |
 |---|---|---|--:|---|---|
@@ -116,7 +116,129 @@ Folder: `hadith/sunni/`. The six books, the Muwatta and the Forties in Arabic an
 | **al-Musannaf — 'Abd al-Razzaq** | المصنف | 'Abd al-Razzaq al-San'ani (d. 211) | 21,056 | Arabic | `al_musannaf_abd_al_razzaq` |
 | **Sahih Ibn Khuzayma** | صحيح ابن خزيمة | Ibn Khuzayma (d. 311) | 3,069 | Arabic | `sahih_ibn_khuzayma` |
 | **al-Mu'jam al-Kabir — al-Tabarani** | المعجم الكبير | al-Tabarani (d. 360) | 22,051 | Arabic | `al_mujam_al_kabir_al_tabarani` |
-| | | **23 books** | **191,033** | | |
+| **Sahih Ibn Hibban** | صحيح ابن حبان | Ibn Hibban (d. 354) | 7,651 | Arabic | `sahih_ibn_hibban` |
+| **Mustakhraj Abi 'Awana** | مستخرج أبي عوانة | Abu 'Awana al-Isfarayini (d. 316) | 6,926 | Arabic | `mustakhraj_abi_awana` |
+| **al-Musnad al-Mustakhraj 'ala Sahih Muslim — Abu Nu'aym** | المسند المستخرج على صحيح مسلم لأبي نعيم | Abu Nu'aym al-Isbahani (d. 430) | 3,242 | Arabic | `al_musnad_al_mustakhraj_ala_sahih_muslim_abu_nuaym` |
+| **al-Ahadith al-Mukhtara — al-Diya' al-Maqdisi** | الأحاديث المختارة | al-Diya' al-Maqdisi (d. 643) | 4,511 | Arabic | `al_ahadith_al_mukhtara_al_diya_al_maqdisi` |
+| **Mukhtasar al-Ahkam (Mustakhraj 'ala Jami' al-Tirmidhi) — al-Tusi** | مختصر الأحكام المستخرج على جامع الترمذي | Abu 'Ali al-Tusi (d. 312) | 1,560 | Arabic | `mukhtasar_al_ahkam_mustakhraj_ala_jami_al_tirmidhi_al_tusi` |
+| **al-Sunan al-Kubra — al-Nasa'i** | السنن الكبرى للنسائي | al-Nasa'i (d. 303) | 11,385 | Arabic | `al_sunan_al_kubra_al_nasai` |
+| **Sunan Sa'id ibn Mansur** | سنن سعيد بن منصور | Sa'id ibn Mansur (d. 220) | 2,817 | Arabic | `sunan_said_ibn_mansur` |
+| **al-Muntaqa — Ibn al-Jarud** | المنتقى من السنن المسندة | Ibn al-Jarud al-Naysaburi (d. 307) | 1,100 | Arabic | `al_muntaqa_ibn_al_jarud` |
+| **Sunan al-Daraqutni** | سنن الدارقطني | al-Daraqutni (d. 385) | 4,263 | Arabic | `sunan_al_daraqutni` |
+| **al-Sunan al-Saghir — al-Bayhaqi** | السنن الصغير للبيهقي | al-Bayhaqi (d. 458) | 1,996 | Arabic | `al_sunan_al_saghir_al_bayhaqi` |
+| **al-Madkhal ila al-Sunan al-Kubra — al-Bayhaqi** | المدخل إلى السنن الكبرى للبيهقي | al-Bayhaqi (d. 458) | 699 | Arabic | `al_madkhal_ila_al_sunan_al_kubra_al_bayhaqi` |
+| **Ma'rifat al-Sunan wa-l-Athar — al-Bayhaqi** | معرفة السنن والآثار للبيهقي | al-Bayhaqi (d. 458) | 5,307 | Arabic | `marifat_al_sunan_wa_l_athar_al_bayhaqi` |
+| **al-Muwatta' — riwayat Muhammad ibn al-Hasan al-Shaybani** | موطأ مالك برواية محمد بن الحسن الشيباني | Malik ibn Anas (d. 179) | 884 | Arabic | `al_muwatta_riwayat_muhammad_ibn_al_hasan_al_shaybani` |
+| **al-Muwatta' — riwayat Abi Mus'ab al-Zuhri** | موطأ مالك برواية أبي مصعب الزهري | Malik ibn Anas (d. 179) | 1,421 | Arabic | `al_muwatta_riwayat_abi_musab_al_zuhri` |
+| **al-Muwatta' — 'Abd Allah ibn Wahb** | موطأ عبد الله بن وهب | 'Abd Allah ibn Wahb (d. 197) | 463 | Arabic | `al_muwatta_abd_allah_ibn_wahb` |
+| **al-Sunan al-Ma'thura — al-Shafi'i (riwayat al-Muzani)** | السنن المأثورة رواية المزني | al-Shafi'i (d. 204) | 623 | Arabic | `al_sunan_al_mathura_al_shafii_riwayat_al_muzani` |
+| **Musnad Abi Dawud al-Tayalisi** | مسند أبي داود الطيالسي | Abu Dawud al-Tayalisi (d. 204) | 2,881 | Arabic | `musnad_abi_dawud_al_tayalisi` |
+| **Musnad Ishaq ibn Rahawayh** | مسند إسحاق بن راهويه | Ishaq ibn Rahawayh (d. 238) | 2,175 | Arabic | `musnad_ishaq_ibn_rahawayh` |
+| **Musnad al-Humaydi** | مسند الحميدي | 'Abd Allah ibn al-Zubayr al-Humaydi (d. 219) | 1,242 | Arabic | `musnad_al_humaydi` |
+| **Musnad Ibn al-Ja'd** | مسند ابن الجعد | 'Ali ibn al-Ja'd al-Jawhari (d. 230) | 3,056 | Arabic | `musnad_ibn_al_jad` |
+| **Musnad al-Shafi'i** | مسند الشافعي | al-Shafi'i (d. 204) | 1,666 | Arabic | `musnad_al_shafii` |
+| **Musnad Ibn Abi Shayba** | مسند ابن أبي شيبة | Ibn Abi Shayba (d. 235) | 1,001 | Arabic | `musnad_ibn_abi_shayba` |
+| **al-Bahr al-Zakhkhar (Musnad al-Bazzar)** | البحر الزخار بمسند البزار | Abu Bakr al-Bazzar (d. 292) | 3,476 | Arabic | `al_bahr_al_zakhkhar_musnad_al_bazzar` |
+| **al-Bahr al-Zakhkhar (Musnad al-Bazzar), volumes 10-13** | البحر الزخار بمسند البزار 10-13 | Abu Bakr al-Bazzar (d. 292) | 2,857 | Arabic | `al_bahr_al_zakhkhar_musnad_al_bazzar_volumes_10_13` |
+| **Musnad Abi Ya'la al-Mawsili** | مسند أبي يعلى الموصلي | Abu Ya'la al-Mawsili (d. 307) | 7,502 | Arabic | `musnad_abi_yala_al_mawsili` |
+| **Musnad al-Ruyani** | مسند الروياني | Muhammad ibn Harun al-Ruyani (d. 307) | 1,550 | Arabic | `musnad_al_ruyani` |
+| **al-Musnad — al-Haytham ibn Kulayb al-Shashi** | المسند للشاشي | al-Haytham ibn Kulayb al-Shashi (d. 335) | 1,464 | Arabic | `al_musnad_al_haytham_ibn_kulayb_al_shashi` |
+| **al-Matalib al-'Aliya — Ibn Hajar** | المطالب العالية بزوائد المسانيد الثمانية لابن حجر | Ibn Hajar al-'Asqalani (d. 852) | 4,782 | Arabic | `al_matalib_al_aliya_ibn_hajar` |
+| **Ithaf al-Khiyara al-Mahara — al-Busiri** | إتحاف الخيرة المهرة بزوائد المسانيد العشرة | al-Busiri (d. 840) | 6,209 | Arabic | `ithaf_al_khiyara_al_mahara_al_busiri` |
+| **Bughyat al-Bahith 'an Zawa'id Musnad al-Harith — al-Haythami** | بغية الباحث عن زوائد مسند الحارث | Nur al-Din al-Haythami (d. 807) | 1,138 | Arabic | `bughyat_al_bahith_an_zawaid_musnad_al_harith_al_haythami` |
+| **Musnad al-Sarraj** | مسند السراج | Muhammad ibn Ishaq al-Sarraj (d. 313) | 1,493 | Arabic | `musnad_al_sarraj` |
+| **Musnad 'A'isha — Ibn Abi Dawud** | مسند عائشة لابن أبي داود | Ibn Abi Dawud al-Sijistani (d. 316) | 103 | Arabic | `musnad_aisha_ibn_abi_dawud` |
+| **Musnad al-Shamiyyin — al-Tabarani** | مسند الشاميين للطبراني | al-Tabarani (d. 360) | 3,574 | Arabic | `musnad_al_shamiyyin_al_tabarani` |
+| **Musnad al-Muwatta' — al-Jawhari** | مسند الموطأ للجوهري | al-Hasan ibn 'Ali al-Jawhari (d. 381) | 697 | Arabic | `musnad_al_muwatta_al_jawhari` |
+| **Musnad Abi Hanifa (riwayat al-Haskafi)** | مسند أبي حنيفة رواية الحصكفي | Abu Hanifa (d. 150) | 512 | Arabic | `musnad_abi_hanifa_riwayat_al_haskafi` |
+| **Musnad al-Shihab — al-Quda'i** | مسند الشهاب | al-Shihab al-Quda'i (d. 454) | 1,381 | Arabic | `musnad_al_shihab_al_qudai` |
+| **Musnad 'Abd Allah ibn al-Mubarak** | مسند عبد الله بن المبارك | 'Abd Allah ibn al-Mubarak (d. 180) | 273 | Arabic | `musnad_abd_allah_ibn_al_mubarak` |
+| **Musnad Abi Hanifa (riwayat Abi Nu'aym)** | مسند أبي حنيفة رواية أبي نعيم | Abu Hanifa (d. 150) | 368 | Arabic | `musnad_abi_hanifa_riwayat_abi_nuaym` |
+| **Musnad Sa'd ibn Abi Waqqas — al-Dawraqi** | مسند سعد بن أبي وقاص للدورقي | Ahmad ibn Ibrahim al-Dawraqi (d. 246) | 120 | Arabic | `musnad_sad_ibn_abi_waqqas_al_dawraqi` |
+| **Musnad 'Abd ibn Humayd** | مسند عبد بن حميد | 'Abd ibn Humayd (d. 249) | 1,603 | Arabic | `musnad_abd_ibn_humayd` |
+| **Musnad 'Abd Allah ibn 'Umar — Abu Umayya al-Tarsusi** | مسند عبد الله بن عمر للطرسوسي | Abu Umayya al-Tarsusi (d. 273) | 97 | Arabic | `musnad_abd_allah_ibn_umar_abu_umayya_al_tarsusi` |
+| **Musnad Abi Bakr al-Siddiq — al-Marwazi** | مسند أبي بكر الصديق للمروزي | Ahmad ibn 'Ali al-Marwazi (d. 292) | 136 | Arabic | `musnad_abi_bakr_al_siddiq_al_marwazi` |
+| **Musnad al-Shafi'i (tartib Sanjar)** | مسند الإمام الشافعي ( ترتيب سنجر) | al-Amir Sanjar (d. 745) | 1,108 | Arabic | `musnad_al_shafii_tartib_sanjar` |
+| **al-Maqsad al-'Ali fi Zawa'id Abi Ya'la — al-Haythami** | المقصد العلي في زوائد أبي يعلى الموصلي جزء | Nur al-Din al-Haythami (d. 807) | 1,801 | Arabic | `al_maqsad_al_ali_fi_zawaid_abi_yala_al_haythami` |
+| **Kashf al-Astar 'an Zawa'id al-Bazzar — al-Haythami** | كشف الأستار | Nur al-Din al-Haythami (d. 807) | 3,454 | Arabic | `kashf_al_astar_an_zawaid_al_bazzar_al_haythami` |
+| **Musnad 'Uqba ibn 'Amir — Ibn Qutlubugha** | مسند عقبة بن عامر | Qasim ibn Qutlubugha (d. 879) | 256 | Arabic | `musnad_uqba_ibn_amir_ibn_qutlubugha` |
+| **al-Jami' — Ma'mar ibn Rashid** | الجامع لمعمر بن راشد | Ma'mar ibn Rashid (d. 154) | 1,645 | Arabic | `al_jami_mamar_ibn_rashid` |
+| **al-Jami' fi al-Hadith — Ibn Wahb** | الجامع في الحديث لابن وهب | 'Abd Allah ibn Wahb (d. 197) | 693 | Arabic | `al_jami_fi_al_hadith_ibn_wahb` |
+| **al-Mu'jam al-Saghir — al-Tabarani** | المعجم الصغير للطبراني | al-Tabarani (d. 360) | 1,195 | Arabic | `al_mujam_al_saghir_al_tabarani` |
+| **al-Mu'jam al-Awsat — al-Tabarani** | المعجم الأوسط للطبراني | al-Tabarani (d. 360) | 9,721 | Arabic | `al_mujam_al_awsat_al_tabarani` |
+| **Mashyakhat Ibn Tahman** | مشيخة ابن طهمان | Ibrahim ibn Tahman (d. 163) | 206 | Arabic | `mashyakhat_ibn_tahman` |
+| **Mu'jam Abi Ya'la** | معجم أبي يعلى الموصلي | Abu Ya'la al-Mawsili (d. 307) | 331 | Arabic | `mujam_abi_yala` |
+| **Mu'jam Ibn al-A'rabi** | معجم ابن الأعرابي | Ibn al-A'rabi (d. 340) | 2,420 | Arabic | `mujam_ibn_al_arabi` |
+| **Mu'jam al-Sahaba — Ibn Qani'** | معجم الصحابة لابن قانع | Ibn Qani' al-Baghdadi (d. 351) | 1,975 | Arabic | `mujam_al_sahaba_ibn_qani` |
+| **Mu'jam Asami Shuyukh Abi Bakr al-Isma'ili** | معجم أسامي شيوخ أبي بكر الإسماعيلي | Abu Bakr al-Isma'ili (d. 371) | 419 | Arabic | `mujam_asami_shuyukh_abi_bakr_al_ismaili` |
+| **Mu'jam Ibn al-Muqri'** | معجم ابن المقرئ | Abu Bakr ibn al-Muqri' (d. 381) | 1,354 | Arabic | `mujam_ibn_al_muqri` |
+| **Mu'jam al-Shuyukh — Ibn Jumay' al-Saydawi** | معجم الشيوخ لابن جميع الصيداوي | Ibn Jumay' al-Saydawi (d. 402) | 389 | Arabic | `mujam_al_shuyukh_ibn_jumay_al_saydawi` |
+| **al-'Umda min al-Fawa'id (Mashyakhat Shuhda)** | العمدة من الفوائد والآثار الصحاح في مشيخة شهدة | Shuhda bint Ahmad al-Dinawari (d. 574) | 111 | Arabic | `al_umda_min_al_fawaid_mashyakhat_shuhda` |
+| **Mashyakhat Muhammad al-Razi Ibn al-Hattab — al-Silafi** | مشيخة محمد الرازي ابن الحطاب | Abu Tahir al-Silafi (d. 576) | 112 | Arabic | `mashyakhat_muhammad_al_razi_ibn_al_hattab_al_silafi` |
+| **Mu'jam al-Safar — al-Silafi** | معجم السفر للسلفي | Abu Tahir al-Silafi (d. 576) | 249 | Arabic | `mujam_al_safar_al_silafi` |
+| **al-Mu'jam al-Mukhtass bi-l-Muhaddithin — al-Dhahabi** | المعجم المختص بالمحدثين الذهبي | al-Dhahabi (d. 748) | 112 | Arabic | `al_mujam_al_mukhtass_bi_l_muhaddithin_al_dhahabi` |
+| **al-Muntakhab min Mu'jam Shuyukh Ibn al-Sam'ani** | المنتخب من معجم شيوخ ابن السمعاني | Ibn al-Sam'ani (d. 562) | 169 | Arabic | `al_muntakhab_min_mujam_shuyukh_ibn_al_samani` |
+| **Mu'jam Ashab al-Qadi Abi 'Ali al-Sadafi — Ibn al-Abbar** | معجم أصحاب القاضي أبي علي الصدفي | Ibn al-Abbar al-Quda'i (d. 658) | 181 | Arabic | `mujam_ashab_al_qadi_abi_ali_al_sadafi_ibn_al_abbar` |
+| **Mashyakhat Ibn Jama'a** | مشيخة ابن جماعة | Ibn Jama'a (d. 739) | 271 | Arabic | `mashyakhat_ibn_jamaa` |
+| **Mashyakhat Ibn al-Bukhari** | مشيخة ابن البخاري | Ahmad ibn Muhammad al-Zahiri (d. 696) | 858 | Arabic | `mashyakhat_ibn_al_bukhari` |
+| **Mu'jam al-Shuyukh al-Kabir — al-Dhahabi** | معجم الشيوخ الكبير للذهبي | al-Dhahabi (d. 748) | 797 | Arabic | `mujam_al_shuyukh_al_kabir_al_dhahabi` |
+| **Mu'jam al-Shuyukh — Taj al-Din al-Subki** | معجم الشيوخ لتاج الدين السبكي | Taj al-Din al-Subki (d. 771) | 446 | Arabic | `mujam_al_shuyukh_taj_al_din_al_subki` |
+| **Hadith Isma'il ibn Ja'far** | حديث إسماعيل بن جعفر | Isma'il ibn Ja'far (d. 180) | 472 | Arabic | `hadith_ismail_ibn_jafar` |
+| **Juz' Abi al-Jahm** | جزء أبي جهم البغدادي | Abu al-Jahm al-Baghdadi (d. 228) | 111 | Arabic | `juz_abi_al_jahm` |
+| **Hadith Yahya ibn Ma'in (riwayat al-Marwazi)** | حديث يحيى بن معين رواية أبي بكر المروزي | Yahya ibn Ma'in (d. 233) | 205 | Arabic | `hadith_yahya_ibn_main_riwayat_al_marwazi` |
+| **Juz' Luwayn al-Missisi** | جزء من حديث لوين المصيصي | Muhammad ibn Sulayman Luwayn (d. 246) | 121 | Arabic | `juz_luwayn_al_missisi` |
+| **Hadith Hisham ibn 'Ammar** | حديث هشام بن عمار | Hisham ibn 'Ammar (d. 245) | 144 | Arabic | `hadith_hisham_ibn_ammar` |
+| **Juz' Hanbal ibn Ishaq** | جزء حنبل بن إسحاق | Hanbal ibn Ishaq (d. 273) | 102 | Arabic | `juz_hanbal_ibn_ishaq` |
+| **al-Awa'il — Ibn Abi 'Asim** | الأوائل لابن أبي عاصم | Ibn Abi 'Asim (d. 287) | 190 | Arabic | `al_awail_ibn_abi_asim` |
+| **al-Mafarid 'an Rasul Allah — Abu Ya'la** | المفاريد عن رسول الله صلى الله عليه وسلم لأبي يعلى الموصلي | Abu Ya'la al-Mawsili (d. 307) | 114 | Arabic | `al_mafarid_an_rasul_allah_abu_yala` |
+| **Fawa'id Ibn al-Bakhtari (juz' 11)** | الجزء الحادي عشر من فوائد ابن البختري | Abu Ja'far ibn al-Bakhtari (d. 339) | 166 | Arabic | `fawaid_ibn_al_bakhtari_juz_11` |
+| **Hadith Ibn al-Bakhtari (juz' 4)** | الجزء الرابع من حديث ابن البختري | Abu Ja'far ibn al-Bakhtari (d. 339) | 240 | Arabic | `hadith_ibn_al_bakhtari_juz_4` |
+| **Six Majalis of the Amali of Ibn al-Bakhtari** | جزء فيه ستة مجالس من أمالي ابن البختري | Abu Ja'far ibn al-Bakhtari (d. 339) | 132 | Arabic | `six_majalis_of_the_amali_of_ibn_al_bakhtari` |
+| **Fawa'id Abi Muhammad al-Fakihi** | فوائد أبي محمد الفاكهي | al-Fakihi (d. 353) | 282 | Arabic | `fawaid_abi_muhammad_al_fakihi` |
+| **al-Ghaylaniyyat — Abu Bakr al-Shafi'i** | الفوائد الشهير بالغيلانيات لأبي بكر الشافعي | Abu Bakr al-Shafi'i (d. 354) | 1,108 | Arabic | `al_ghaylaniyyat_abu_bakr_al_shafii` |
+| **Turuq Hadith Man Kadhaba 'Alayya — al-Tabarani** | طرق حديث من كذب علي متعمدا للطبراني | al-Tabarani (d. 360) | 177 | Arabic | `turuq_hadith_man_kadhaba_alayya_al_tabarani` |
+| **Juz' al-Alf Dinar — al-Qati'i** | جزء الألف دينار للقطيعي | Abu Bakr al-Qati'i (d. 368) | 317 | Arabic | `juz_al_alf_dinar_al_qatii` |
+| **Juz' ma rawahu Abu al-Zubayr 'an ghayr Jabir — Abu al-Shaykh** | جزء ما رواه أبي الزبير عن غير جابر | Abu al-Shaykh al-Isbahani (d. 369) | 128 | Arabic | `juz_ma_rawahu_abu_al_zubayr_an_ghayr_jabir_abu_al_shaykh` |
+| **Fawa'id Ibn Hayyan — Abu al-Shaykh** | فوائد ابن حيان | Abu al-Shaykh al-Isbahani (d. 369) | 137 | Arabic | `fawaid_ibn_hayyan_abu_al_shaykh` |
+| **Ghara'ib Malik ibn Anas — Ibn al-Muzaffar** | غرائب مالك بن أنس | Muhammad ibn al-Muzaffar (d. 379) | 177 | Arabic | `gharaib_malik_ibn_anas_ibn_al_muzaffar` |
+| **Hadith Abi al-Fadl al-Zuhri** | حديث أبي الفضل الزهري | al-Hasan ibn 'Ali al-Jawhari (d. 381) | 712 | Arabic | `hadith_abi_al_fadl_al_zuhri` |
+| **al-Fawa'id al-Muntaqat 'an al-Shuyukh al-'Awali — al-Harbi** | الفوائد المنتقاة عن الشيوخ العوالي للحربي | 'Ali ibn 'Umar al-Harbi (d. 386) | 151 | Arabic | `al_fawaid_al_muntaqat_an_al_shuyukh_al_awali_al_harbi` |
+| **Juz' Abi al-Tahir al-Dhuhli** | جزء أبي الطاهر | Abu al-Tahir al-Dhuhli (d. 393) | 154 | Arabic | `juz_abi_al_tahir_al_dhuhli` |
+| **Juz' Ibn Marduyah min Hadith al-Tabarani** | جزء فيه ما انتقى ابن مردويه على أبي القاسم الطبراني لابن مردويه | Ibn Marduyah (d. 410) | 169 | Arabic | `juz_ibn_marduyah_min_hadith_al_tabarani` |
+| **al-Arba'un fi Shuyukh al-Sufiyya — al-Malini** | الأربعون في شيوخ الصوفية للماليني | Ahmad ibn Muhammad al-Malini (d. 412) | 136 | Arabic | `al_arbaun_fi_shuyukh_al_sufiyya_al_malini` |
+| **Fawa'id Tammam al-Razi** | فوائد تمام الرازي | Tammam ibn Muhammad al-Razi (d. 414) | 1,690 | Arabic | `fawaid_tammam_al_razi` |
+| **Fawa'id al-'Iraqiyyin — al-Naqqash** | فوائد العراقيين للنقاش | 'Ali ibn 'Amr al-Naqqash (d. 414) | 110 | Arabic | `fawaid_al_iraqiyyin_al_naqqash` |
+| **al-Arba'un al-Sughra — al-Bayhaqi** | الأربعون الصغرى للبيهقي | al-Bayhaqi (d. 458) | 110 | Arabic | `al_arbaun_al_sughra_al_bayhaqi` |
+| **al-Mihrawaniyyat** | المهروانيات والفوائد المنتخبة الصحاح والغرائب ليوسف بن محمد | Yusuf ibn Muhammad al-Mihrawani (d. 468) | 173 | Arabic | `al_mihrawaniyyat` |
+| **al-Arba'un al-Murattaba 'ala Tabaqat al-Arba'in — Ibn al-Mufaddal** | الأربعين المرتبة على طبقات الأربعين لابن المفضل المقدسي | 'Ali ibn al-Mufaddal al-Maqdisi (d. 611) | 207 | Arabic | `al_arbaun_al_murattaba_ala_tabaqat_al_arbain_ibn_al_mufaddal` |
+| **Juz' min Hadith Abi Bakr ibn al-Muqri'** | جزء من حديث أبي بكر بن المقرئ | Muhammad ibn 'Abd al-Rahman al-Muqri' (d. 618) | 187 | Arabic | `juz_min_hadith_abi_bakr_ibn_al_muqri` |
+| **'Awali Malik — riwayat Ibn al-Hajib** | عوالي مالك بن أنس رواية ابن الحاجب | 'Umar ibn al-Hajib al-Amini (d. 630) | 101 | Arabic | `awali_malik_riwayat_ibn_al_hajib` |
+| **'Awali Malik — Abu Ahmad al-Hakim** | عوالي مالك بن أنس لأبي أحمد الحاكم | Abu Ahmad al-Hakim (d. 378) | 236 | Arabic | `awali_malik_abu_ahmad_al_hakim` |
+| **al-Awa'il — Abu 'Aruba al-Harrani** | الأوائل | Abu 'Aruba al-Harrani (d. 318) | 123 | Arabic | `al_awail_abu_aruba_al_harrani` |
+| **Juz' min Nuskhat Ibrahim ibn Sa'd** | جزء من نسخة إبراهيم بن سعد | 'Abd al-Wahhab ibn Manda (d. 475) | 104 | Arabic | `juz_min_nuskhat_ibrahim_ibn_sad` |
+| **Fawa'id Ibn Bishran (juz' 1-2)** | الجزء الأول والثاني من فوائد ابن بشران | Abu al-Husayn ibn Bishran (d. 415) | 160 | Arabic | `fawaid_ibn_bishran_juz_1_2` |
+| **al-Athar al-Marwiyya fi al-At'ima al-Sariyya — Ibn Bashkuwal** | الآثار المروية في الأطعمة العطرية | Ibn Bashkuwal (d. 578) | 127 | Arabic | `al_athar_al_marwiyya_fi_al_atima_al_sariyya_ibn_bashkuwal` |
+| **al-Arba'un min al-Musawat — Ibn 'Asakir** | الأربعون حديثا من المساواة | Ibn 'Asakir al-Dimashqi (d. 571) | 121 | Arabic | `al_arbaun_min_al_musawat_ibn_asakir` |
+| **al-Tuyuriyyat** | الطيوريات | Abu al-Hasan al-Tuyuri (d. 500) | 510 | Arabic | `al_tuyuriyyat` |
+| **Juz' Abi al-'Abbas ibn 'Ism** | جزء أبي العباس بن عصم | Abu al-'Abbas ibn 'Ism (d. 405) | 101 | Arabic | `juz_abi_al_abbas_ibn_ism` |
+| **Juz' al-Hasan ibn Rashiq** | جزء الحسن بن رشيق | al-Hasan ibn Rashiq (d. 370) | 100 | Arabic | `juz_al_hasan_ibn_rashiq` |
+| **Fawa'id Ibn Akhi Mimi al-Daqqaq** | فوائد ابن أخي ميمي الدقاق | Ibn Akhi Mimi al-Daqqaq (d. 390) | 617 | Arabic | `fawaid_ibn_akhi_mimi_al_daqqaq` |
+| **Ahadith 'Affan ibn Muslim** | أحاديث عفان بن مسلم | 'Affan ibn Muslim al-Saffar (d. 219) | 318 | Arabic | `ahadith_affan_ibn_muslim` |
+| **Juz' Sa'dan ibn Nasr** | جزء أبي عثمان سعدان بن نصر بن منصور المخرمي | Sa'dan ibn Nasr al-Mukharrimi (d. 265) | 144 | Arabic | `juz_sadan_ibn_nasr` |
+| **Musnad Abi Hurayra (juz' 2) — Ibrahim ibn Harb** | الجزء الثاني من مسند أبي هريرة | Ibrahim ibn Harb al-'Askari (d. 282) | 100 | Arabic | `musnad_abi_hurayra_juz_2_ibrahim_ibn_harb` |
+| **al-Ahadith al-Mi'a — Ibn Tulun** | الأحاديث المائة للحافظ العلامة محمد بن علي بن طولون | Muhammad ibn 'Ali ibn Tulun (d. 953) | 100 | Arabic | `al_ahadith_al_mia_ibn_tulun` |
+| **Bughyat al-Multamis — al-'Ala'i** | بغية الملتمس | al-'Ala'i (d. 761) | 101 | Arabic | `bughyat_al_multamis_al_alai` |
+| **Nazm al-La'ali bi-l-Mi'a al-'Awali — Ibn Hajar** | نظم الآلي بالمائة العوالي | Ibn Hajar al-'Asqalani (d. 852) | 118 | Arabic | `nazm_al_laali_bi_l_mia_al_awali_ibn_hajar` |
+| **al-Amali fi Athar al-Sahaba — 'Abd al-Razzaq** | الأمالي في آثار الصحابة لعبد الرزاق الصنعاني | 'Abd al-Razzaq al-San'ani (d. 211) | 194 | Arabic | `al_amali_fi_athar_al_sahaba_abd_al_razzaq` |
+| **Amali Abi Ishaq al-Hashimi** | أمالي أبي إسحاق | Ibrahim ibn 'Abd al-Samad al-Hashimi (d. 325) | 104 | Arabic | `amali_abi_ishaq_al_hashimi` |
+| **Amali al-Mahamili (riwayat Ibn Yahya al-Bayyi')** | أمالي المحاملي رواية ابن يحيى البيع | al-Husayn ibn Isma'il al-Mahamili (d. 330) | 526 | Arabic | `amali_al_mahamili_riwayat_ibn_yahya_al_bayyi` |
+| **Amali al-Zajjaji** | أمالي الزجاج | 'Abd al-Rahman ibn Ishaq al-Zajjaji (d. 340) | 225 | Arabic | `amali_al_zajjaji` |
+| **Amali Ibn Sam'un al-Wa'iz** | أمالي ابن سمعون الواعظ | Ibn Sam'un al-Wa'iz (d. 387) | 342 | Arabic | `amali_ibn_samun_al_waiz` |
+| **Amali Ibn Bishran** | أمالي ابن بشران | Abu al-Qasim ibn Bishran (d. 430) | 988 | Arabic | `amali_ibn_bishran` |
+| **al-Amali al-Khamisiyya — al-Shajari** | الأمالي الخميسية للشجري | Yahya ibn al-Husayn al-Shajari (d. 499) | 2,229 | Arabic | `al_amali_al_khamisiyya_al_shajari` |
+| **Amali Ibn Bishran (other majalis)** | أمالي ابن بشران ( مجالس أخرى ) | 'Abd al-Malik ibn Bishran (d. 431) | 1,026 | Arabic | `amali_ibn_bishran_other_majalis` |
+| **Majalis min Amali Ibn Manda** | مجالس من أمالي أبي عبد الله بن منده | Abu 'Abd Allah ibn Manda (d. 395) | 418 | Arabic | `majalis_min_amali_ibn_manda` |
+| | | **145 books** | **344,865** | | |
 
 ## 📘 Shia hadith collections
 
@@ -312,6 +434,7 @@ Every book records its licence, and isnady shows them all under **Help → Licen
 | Riyad al-Salihin, al-Shama'il, Bulugh al-Maram, al-Adab al-Mufrad, Mishkat — text and English | sunnah.com, via AhmedBaset/hadith-json | not stated |
 | The Shia collections — text, English, grades | thaqalayn.net, via MohammedArab1/ThaqalaynAPI | not stated |
 | al-Hakim's Mustadrak; al-Saduq's Faqih, al-Tusi's Tahdhib and Istibsar; the Taqrib, al-Najashi's Rijal, al-Tusi's Rijal and Fihrist, al-Kashshi's Ikhtiyar; Ibn Hisham's Sira; al-Dhahabi's Siyar and Tadhkira; Ibn Hajar's Isaba and Ibn al-Athir's Usd al-Ghaba | the OpenITI corpus | not stated |
+| 122 hadith books after the Six — Ibn Hibban, al-Nasa'i's Kubra, al-Daraqutni, the musnads of al-Tayalisi, Ibn Rahawayh, al-Humaydi, al-Bazzar and Abu Ya'la, al-Tabarani's Awsat and Saghir, the mu'jams, mashyakhas, ajza' and amali — text, numbers and pages | [hadith-kg](https://huggingface.co/datasets/emadjumaah/hadith-kg) by Emad Jumaah | CC BY 4.0 |
 | al-Tusi's Mashyakha of al-Tahdhib and al-Istibsar | the printed edition (Dar al-Kutub al-Islamiyya; al-Tahdhib with the Sharh al-Mashyakha of Hasan al-Musawi al-Kharsan), as [lib.eshia.ir](https://lib.eshia.ir) gives it | not stated |
 | The Qur'an — the Arabic and the translations | fawazahmed0/quran-api; the Arabic from tanzil.net, the translations from Tanzil, QuranEnc and others, each named in catalog.json | The Unlicense (the collection); Tanzil's text verbatim, as its terms ask |
 
