@@ -1012,5 +1012,15 @@
  "mirrors": {
   "kotan-tech": "https://github.com/kotan-tech/isnady-data/releases/download/db-2026-12-20/",
   "isnady.net": "https://isnady.net/data/packs/"
+ },
+ "counts": {
+  "file": "pack-counts.zip",
+  "size": 69360,
+  "sha256": "656e4271e38b61582c9233147832cf30e56f90730a2c22e2e815b24dfd92d425",
+  "unpacked": 217088,
+  "sahifa": 2112,
+  "parallels": 189,
+  "sira": 4628,
+  "books": 43
  }
 }
