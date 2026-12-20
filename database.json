@@ -1,9 +1,9 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-20",
  "schema": 8,
  "books": 43,
- "hadith": 241043,
- "texts": 340747,
+ "hadith": 241215,
+ "texts": 497579,
  "narrators": 17930,
  "grades": 87033,
  "sources": [
@@ -71,8 +71,8 @@
   "tadhkirat_al_huffaz_al_dhahabi",
   "usd_al_ghaba_ibn_al_athir"
  ],
- "file": "isnady-db-2026-12-11.zip",
- "size": 449514334,
- "sha256": "09d13131e7a2859632bf23f9027c4d0bfb024c182efc4500b87f6aed1462b5fc",
- "url": "https://github.com/bayramkotan/isnady-data/releases/download/db-2026-12-11/isnady-db-2026-12-11.zip"
+ "file": "isnady-db-2026-12-20.zip",
+ "size": 697578380,
+ "sha256": "841d74174bd622cf34a94ef676b2b66dc14f06d84fad4ec9aa8bf048f70fbe15",
+ "url": "https://github.com/bayramkotan/isnady-data/releases/download/db-2026-12-20/isnady-db-2026-12-20.zip"
 }
