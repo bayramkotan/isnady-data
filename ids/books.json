@@ -1,0 +1,349 @@
+{
+"format": 1,
+"books": {
+"BUK": {
+"key": "bukhari",
+"title": "Sahih al-Bukhari",
+"title_ar": "صحيح البخاري",
+"tradition": "sunni",
+"edition": "Fath al-Bari numbering (Fu'ad 'Abd al-Baqi), 1-7563",
+"since": "2026-12-20"
+},
+"MUS": {
+"key": "muslim",
+"title": "Sahih Muslim",
+"title_ar": "صحيح مسلم",
+"tradition": "sunni",
+"edition": "Fu'ad 'Abd al-Baqi, 1-3033 with its narrations; al-Muqaddima as M",
+"since": "2026-12-20"
+},
+"ABD": {
+"key": "abudawud",
+"title": "Sunan Abi Dawud",
+"title_ar": "سنن أبي داود",
+"tradition": "sunni",
+"edition": "the common numbering, 1-5274 (as sunnah.com)",
+"since": "2026-12-20"
+},
+"TIR": {
+"key": "tirmidhi",
+"title": "Jami' al-Tirmidhi",
+"title_ar": "جامع الترمذي",
+"tradition": "sunni",
+"edition": "Ahmad Shakir's numbering, 1-3956 (as sunnah.com)",
+"since": "2026-12-20"
+},
+"NAS": {
+"key": "nasai",
+"title": "Sunan al-Nasa'i",
+"title_ar": "سنن النسائي",
+"tradition": "sunni",
+"edition": "al-Mujtaba, 1-5758 (as sunnah.com; some printings differ by a few)",
+"since": "2026-12-20"
+},
+"IBM": {
+"key": "ibnmajah",
+"title": "Sunan Ibn Majah",
+"title_ar": "سنن ابن ماجه",
+"tradition": "sunni",
+"edition": "Fu'ad 'Abd al-Baqi, 1-4341",
+"since": "2026-12-20"
+},
+"MAL": {
+"key": "malik",
+"title": "Muwatta Malik",
+"title_ar": "موطأ مالك",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source (Yahya's recension)",
+"since": "2026-12-20"
+},
+"NW40": {
+"key": "nawawi",
+"title": "Forty Hadith of al-Nawawi",
+"title_ar": "الأربعون النووية",
+"tradition": "sunni",
+"edition": "al-Nawawi's own, 1-42",
+"since": "2026-12-20"
+},
+"QD40": {
+"key": "qudsi",
+"title": "Forty Hadith Qudsi",
+"title_ar": "الأربعون القدسية",
+"tradition": "sunni",
+"edition": "1-40",
+"since": "2026-12-20"
+},
+"DH40": {
+"key": "dehlawi",
+"title": "Forty Hadith of Shah Waliullah Dehlawi",
+"title_ar": "أربعون الدهلوي",
+"tradition": "sunni",
+"edition": "1-40",
+"since": "2026-12-20"
+},
+"AHM": {
+"key": "ahmad",
+"title": "Musnad Ahmad ibn Hanbal",
+"title_ar": "مسند أحمد بن حنبل",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source (1-26363), not al-Risala's",
+"since": "2026-12-20"
+},
+"DAR": {
+"key": "darimi",
+"title": "Sunan al-Darimi",
+"title_ar": "سنن الدارمي",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source (1-3367), not Dar al-Mughni's",
+"since": "2026-12-20"
+},
+"RIY": {
+"key": "riyad",
+"title": "Riyad al-Salihin",
+"title_ar": "رياض الصالحين",
+"tradition": "sunni",
+"edition": "1-1896",
+"since": "2026-12-20"
+},
+"SHM": {
+"key": "shamail",
+"title": "al-Shama'il al-Muhammadiyya",
+"title_ar": "الشمائل المحمدية",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"BUL": {
+"key": "bulugh",
+"title": "Bulugh al-Maram",
+"title_ar": "بلوغ المرام",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"ADB": {
+"key": "adab",
+"title": "al-Adab al-Mufrad",
+"title_ar": "الأدب المفرد",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"MSK": {
+"key": "mishkat",
+"title": "Mishkat al-Masabih",
+"title_ar": "مشكاة المصابيح",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"HAK": {
+"key": "mustadrak",
+"title": "al-Mustadrak 'ala al-Sahihayn",
+"title_ar": "المستدرك على الصحيحين",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"BAY": {
+"key": "sunan-kubra",
+"title": "al-Sunan al-Kubra — al-Bayhaqi",
+"title_ar": "السنن الكبرى",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"IAS": {
+"key": "musannaf-ibn-abi-shayba",
+"title": "al-Musannaf — Ibn Abi Shayba",
+"title_ar": "المصنف",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"ARZ": {
+"key": "musannaf-abd-al-razzaq",
+"title": "al-Musannaf — 'Abd al-Razzaq",
+"title_ar": "المصنف",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source (1-21033)",
+"since": "2026-12-20"
+},
+"KHZ": {
+"key": "ibn-khuzayma",
+"title": "Sahih Ibn Khuzayma",
+"title_ar": "صحيح ابن خزيمة",
+"tradition": "sunni",
+"edition": "the numbering of isnady-data's source (1-3079)",
+"since": "2026-12-20"
+},
+"TBK": {
+"key": "tabarani-kabir",
+"title": "al-Mu'jam al-Kabir — al-Tabarani",
+"title_ar": "المعجم الكبير",
+"tradition": "sunni",
+"edition": "volume and number",
+"since": "2026-12-20"
+},
+"KAF": {
+"key": "kafi",
+"title": "al-Kafi — al-Kulayni",
+"title_ar": "الكافي",
+"tradition": "shia",
+"edition": "volume and number",
+"since": "2026-12-20"
+},
+"FQH": {
+"key": "faqih",
+"title": "Man La Yahduruhu al-Faqih — al-Saduq",
+"title_ar": "من لا يحضره الفقيه",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"THZ": {
+"key": "tahdhib",
+"title": "Tahdhib al-Ahkam — al-Tusi",
+"title_ar": "تهذيب الأحكام",
+"tradition": "shia",
+"edition": "volume and number",
+"since": "2026-12-20"
+},
+"IST": {
+"key": "istibsar",
+"title": "al-Istibsar — al-Tusi",
+"title_ar": "الاستبصار",
+"tradition": "shia",
+"edition": "volume and number",
+"since": "2026-12-20"
+},
+"KSH": {
+"key": "kashshi",
+"title": "Ikhtiyar Ma'rifat al-Rijal (its reports) — al-Kashshi",
+"title_ar": "اختيار معرفة الرجال (أخباره)",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"UYN": {
+"key": "uyun",
+"title": "ʿUyun Akhbar al-Rida — al-Saduq",
+"title_ar": "عيون أخبار الرضا",
+"tradition": "shia",
+"edition": "volume and number",
+"since": "2026-12-20"
+},
+"AMS": {
+"key": "amali-saduq",
+"title": "al-Amali — al-Saduq",
+"title_ar": "الأمالي (الصدوق)",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"KHS": {
+"key": "khisal",
+"title": "al-Khisal — al-Saduq",
+"title_ar": "الخصال",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"TWH": {
+"key": "tawhid",
+"title": "al-Tawhid — al-Saduq",
+"title_ar": "التوحيد",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"MAN": {
+"key": "maani",
+"title": "Ma'ani al-Akhbar — al-Saduq",
+"title_ar": "معاني الأخبار",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"THW": {
+"key": "thawab",
+"title": "Thawab al-A'mal wa 'Iqab al-A'mal — al-Saduq",
+"title_ar": "ثواب الأعمال وعقاب الأعمال",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"SFS": {
+"key": "sifat-shia",
+"title": "Sifat al-Shi'a — al-Saduq",
+"title_ar": "صفات الشيعة",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"FDS": {
+"key": "fadail-shia",
+"title": "Fada'il al-Shi'a — al-Saduq",
+"title_ar": "فضائل الشيعة",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"AMF": {
+"key": "amali-mufid",
+"title": "al-Amali — al-Mufid",
+"title_ar": "الأمالي (المفيد)",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"KZY": {
+"key": "kamil-ziyarat",
+"title": "Kamil al-Ziyarat — Ibn Qulawayh",
+"title_ar": "كامل الزيارات",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"GHN": {
+"key": "ghayba-numani",
+"title": "Kitab al-Ghayba — al-Nu'mani",
+"title_ar": "كتاب الغيبة (النعماني)",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"GHT": {
+"key": "ghayba-tusi",
+"title": "Kitab al-Ghayba — al-Tusi",
+"title_ar": "كتاب الغيبة (الطوسي)",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"MUM": {
+"key": "mumin",
+"title": "Kitab al-Mu'min — al-Ahwazi",
+"title_ar": "كتاب المؤمن",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"ZHD": {
+"key": "zuhd",
+"title": "Kitab al-Zuhd — al-Ahwazi",
+"title_ar": "كتاب الزهد",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+},
+"MJM": {
+"key": "mujam-mutabara",
+"title": "Mu'jam al-Ahadith al-Mu'tabara — al-Muhsini",
+"title_ar": "معجم الأحاديث المعتبرة",
+"tradition": "shia",
+"edition": "the numbering of isnady-data's source",
+"since": "2026-12-20"
+}
+}
+}
