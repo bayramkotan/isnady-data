@@ -149,7 +149,7 @@ and puts them into the ready database and every pack (`hadith_refs`, scheme `isn
 | `SDN` | Juz' Sa'dan ibn Nasr | جزء أبي عثمان سعدان بن نصر بن منصور المخرمي | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
 | `SFR` | Mu'jam al-Safar — al-Silafi | معجم السفر للسلفي | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
 | `SHD` | al-'Umda min al-Fawa'id (Mashyakhat Shuhda) | العمدة من الفوائد والآثار الصحاح في مشيخة شهدة | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
-| `SHJ` | al-Amali al-Khamisiyya — al-Shajari | الأمالي الخميسية للشجري | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
+| `SHJ` | al-Amali al-Khamisiyya — al-Shajari | الأمالي الخميسية للشجري | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 (retired 2026-12-21) |
 | `SHM` | al-Shama'il al-Muhammadiyya | الشمائل المحمدية | the numbering of isnady-data's source | 2026-12-20 |
 | `SHS` | al-Musnad — al-Haytham ibn Kulayb al-Shashi | المسند للشاشي | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
 | `SMA` | al-Muntakhab min Mu'jam Shuyukh Ibn al-Sam'ani | المنتخب من معجم شيوخ ابن السمعاني | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
@@ -173,7 +173,7 @@ and puts them into the ready database and every pack (`hadith_refs`, scheme `isn
 | `YLA` | Musnad Abi Ya'la al-Mawsili | مسند أبي يعلى الموصلي | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
 | `YLM` | Mu'jam Abi Ya'la | معجم أبي يعلى الموصلي | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
 | `ZHR` | Hadith Abi al-Fadl al-Zuhri | حديث أبي الفضل الزهري | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
-| `ZJJ` | Amali al-Zajjaji | أمالي الزجاج | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
+| `ZJJ` | Amali al-Zajjaji | أمالي الزجاج | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 (retired 2026-12-21) |
 | `AMF` | al-Amali — al-Mufid | الأمالي (المفيد) | the numbering of isnady-data's source | 2026-12-20 |
 | `AMS` | al-Amali — al-Saduq | الأمالي (الصدوق) | the numbering of isnady-data's source | 2026-12-20 |
 | `FDS` | Fada'il al-Shi'a — al-Saduq | فضائل الشيعة | the numbering of isnady-data's source | 2026-12-20 |

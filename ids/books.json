@@ -1279,7 +1279,8 @@
 "title_ar": "أمالي الزجاج",
 "tradition": "sunni",
 "edition": "the numbering of isnady-data's source (hadith-kg)",
-"since": "2026-12-20"
+"since": "2026-12-20",
+"retired": "2026-12-21"
 },
 "SMU": {
 "key": "amali-ibn-samun",
@@ -1303,7 +1304,8 @@
 "title_ar": "الأمالي الخميسية للشجري",
 "tradition": "sunni",
 "edition": "the numbering of isnady-data's source (hadith-kg)",
-"since": "2026-12-20"
+"since": "2026-12-20",
+"retired": "2026-12-21"
 },
 "BSB": {
 "key": "amali-ibn-bishran-2",
