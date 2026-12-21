@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
- "books": 165,
- "hadith": 394571,
+ "date": "2026-12-21",
+ "books": 163,
+ "hadith": 392117,
  "narrators": 17930,
  "traditions": {
   "shia": {
@@ -9,8 +9,8 @@
    "hadith": 50185
   },
   "sunni": {
-   "books": 145,
-   "hadith": 344386
+   "books": 143,
+   "hadith": 341932
   }
  },
  "per_book": {
@@ -35,8 +35,6 @@
   "amali-mahamili": 526,
   "amali-mufid": 387,
   "amali-saduq": 1082,
-  "amali-shajari": 2229,
-  "amali-zajjaji": 225,
   "arbain-bayhaqi": 110,
   "arbain-ibn-al-mufaddal": 207,
   "arbain-malini": 136,

@@ -203,12 +203,12 @@ isnady-data keeps two things apart: the **raw books**, which are this repository
 | tabaqat | 4 | 44 MB |
 | **all** | **184** | **716 MB** |
 
-### The ready data of 2026-12-20
+### The ready data of 2026-12-21
 
 | File | Size | Holds |
 |---|--:|---|
-| `isnady-db-2026-12-20.zip` | 943 MB | 165 books, 395,047 hadith, 651,411 texts, 17,930 narrators |
-| `pack-*.zip` | 250 MB | 244 packs |
+| `isnady-db-2026-12-21.zip` | 944 MB | 163 books, 392,593 hadith, 648,957 texts, 17,930 narrators |
+| `pack-*.zip` | 252 MB | 242 packs |
 
 Unzipped, the ready database is about three times its zip.
 

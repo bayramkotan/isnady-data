@@ -1,9 +1,9 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "schema": 8,
- "books": 165,
- "hadith": 395047,
- "texts": 651411,
+ "books": 163,
+ "hadith": 392593,
+ "texts": 648957,
  "narrators": 17930,
  "grades": 87033,
  "sources": [
@@ -34,8 +34,6 @@
   "isnady-amali-mahamili",
   "isnady-amali-mufid",
   "isnady-amali-saduq",
-  "isnady-amali-shajari",
-  "isnady-amali-zajjaji",
   "isnady-arbain-bayhaqi",
   "isnady-arbain-ibn-al-mufaddal",
   "isnady-arbain-malini",
@@ -194,8 +192,8 @@
   "usd_al_ghaba_ibn_al_athir"
  ],
  "library": {
-  "books": 165,
-  "hadith": 394571,
+  "books": 163,
+  "hadith": 392117,
   "narrators": 17930,
   "traditions": {
    "shia": {
@@ -203,14 +201,14 @@
     "hadith": 50185
    },
    "sunni": {
-    "books": 145,
-    "hadith": 344386
+    "books": 143,
+    "hadith": 341932
    }
   }
  },
  "numbered": 395054,
- "file": "isnady-db-2026-12-20.zip",
- "size": 942883575,
- "sha256": "58939187af0b01492019697bac639db1d9f859558db74492a3283b289c4c4be1",
- "url": "https://github.com/bayramkotan/isnady-data/releases/download/db-2026-12-20/isnady-db-2026-12-20.zip"
+ "file": "isnady-db-2026-12-21.zip",
+ "size": 943610024,
+ "sha256": "288166708373fe42a9601c27c3abd3c1dde4d4c2f870af4c7d76e355a2a55aa4",
+ "url": "https://github.com/bayramkotan/isnady-data/releases/download/db-2026-12-21/isnady-db-2026-12-21.zip"
 }
