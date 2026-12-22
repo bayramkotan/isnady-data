@@ -1302,10 +1302,9 @@
 "key": "amali-shajari",
 "title": "al-Amali al-Khamisiyya — al-Shajari",
 "title_ar": "الأمالي الخميسية للشجري",
-"tradition": "sunni",
+"tradition": "zaydi",
 "edition": "the numbering of isnady-data's source (hadith-kg)",
-"since": "2026-12-20",
-"retired": "2026-12-21"
+"since": "2026-12-20"
 },
 "BSB": {
 "key": "amali-ibn-bishran-2",
@@ -1322,6 +1321,22 @@
 "tradition": "sunni",
 "edition": "the numbering of isnady-data's source (hadith-kg)",
 "since": "2026-12-20"
+},
+"ZYD": {
+"key": "musnad-zayd",
+"title": "Musnad Zayd ibn 'Ali",
+"title_ar": "مسند زيد",
+"tradition": "zaydi",
+"edition": "the numbering of isnady-data's source (hadith-kg)",
+"since": "2026-12-21"
+},
+"RBH": {
+"key": "musnad-al-rabi",
+"title": "Musnad al-Rabi' ibn Habib",
+"title_ar": "مسند الربيع بن حبيب",
+"tradition": "ibadi",
+"edition": "the numbering of isnady-data's source (hadith-kg)",
+"since": "2026-12-21"
 }
 }
 }

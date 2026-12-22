@@ -149,7 +149,6 @@ and puts them into the ready database and every pack (`hadith_refs`, scheme `isn
 | `SDN` | Juz' Sa'dan ibn Nasr | جزء أبي عثمان سعدان بن نصر بن منصور المخرمي | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
 | `SFR` | Mu'jam al-Safar — al-Silafi | معجم السفر للسلفي | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
 | `SHD` | al-'Umda min al-Fawa'id (Mashyakhat Shuhda) | العمدة من الفوائد والآثار الصحاح في مشيخة شهدة | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
-| `SHJ` | al-Amali al-Khamisiyya — al-Shajari | الأمالي الخميسية للشجري | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 (retired 2026-12-21) |
 | `SHM` | al-Shama'il al-Muhammadiyya | الشمائل المحمدية | the numbering of isnady-data's source | 2026-12-20 |
 | `SHS` | al-Musnad — al-Haytham ibn Kulayb al-Shashi | المسند للشاشي | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
 | `SMA` | al-Muntakhab min Mu'jam Shuyukh Ibn al-Sam'ani | المنتخب من معجم شيوخ ابن السمعاني | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
@@ -189,8 +188,11 @@ and puts them into the ready database and every pack (`hadith_refs`, scheme `isn
 | `MJM` | Mu'jam al-Ahadith al-Mu'tabara — al-Muhsini | معجم الأحاديث المعتبرة | the numbering of isnady-data's source | 2026-12-20 |
 | `MUM` | Kitab al-Mu'min — al-Ahwazi | كتاب المؤمن | the numbering of isnady-data's source | 2026-12-20 |
 | `SFS` | Sifat al-Shi'a — al-Saduq | صفات الشيعة | the numbering of isnady-data's source | 2026-12-20 |
+| `SHJ` | al-Amali al-Khamisiyya — al-Shajari | الأمالي الخميسية للشجري | the numbering of isnady-data's source (hadith-kg) | 2026-12-20 |
 | `THW` | Thawab al-A'mal wa 'Iqab al-A'mal — al-Saduq | ثواب الأعمال وعقاب الأعمال | the numbering of isnady-data's source | 2026-12-20 |
 | `THZ` | Tahdhib al-Ahkam — al-Tusi | تهذيب الأحكام | volume and number | 2026-12-20 |
 | `TWH` | al-Tawhid — al-Saduq | التوحيد | the numbering of isnady-data's source | 2026-12-20 |
 | `UYN` | ʿUyun Akhbar al-Rida — al-Saduq | عيون أخبار الرضا | volume and number | 2026-12-20 |
 | `ZHD` | Kitab al-Zuhd — al-Ahwazi | كتاب الزهد | the numbering of isnady-data's source | 2026-12-20 |
+| `RBH` | Musnad al-Rabi' ibn Habib | مسند الربيع بن حبيب | the numbering of isnady-data's source (hadith-kg) | 2026-12-21 |
+| `ZYD` | Musnad Zayd ibn 'Ali | مسند زيد | the numbering of isnady-data's source (hadith-kg) | 2026-12-21 |
